@@ -307,6 +307,25 @@
   ],
   "larry-page": [
     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Larry_Page_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Larry_Page_(cropped).jpg",
+      "auteur": "Joi Ito / Bonnifac",
+      "credit": "Joi Ito / Bonnifac",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Larry Page, photographie du 20 mai 2008, recadrée et agrandie par la source.",
+      "image_width": 648,
+      "image_height": 745,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-11-29",
+      "technical_load_status": "original_retrieved_via_web_not_browser_tested",
+      "editorial_priority": 100
+    },
+    {
       "type": "portrait",
       "src": "https://www.forbes.be/fr/wp-content/uploads/2024/10/Larry-Page-copie-1920x1562.jpg",
       "credit": "Source : Forbes Belgique ; photographe non renseigné",
@@ -386,6 +405,25 @@
     }
   ],
   "sergey-brin": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sergey_Brin_2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sergey_Brin_2008.jpg",
+      "auteur": "Steve Jurvetson",
+      "credit": "Steve Jurvetson",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Sergey Brin au BBC World Debate, 27 février 2008. Recadrage par la source.",
+      "image_width": 801,
+      "image_height": 1235,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-11-29",
+      "technical_load_status": "original_retrieved_via_web_not_browser_tested",
+      "editorial_priority": 100
+    },
     {
       "type": "portrait",
       "src": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i4Ia8eQzuqHo/v1/-1x-1.webp",
@@ -798,6 +836,25 @@
     }
   ],
   "steve-ballmer": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Steve_Ballmer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Steve_Ballmer.jpg",
+      "auteur": "Luc Van Braekel",
+      "credit": "Luc Van Braekel",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Steve Ballmer, 24 avril 2008 (archive).",
+      "image_width": 1152,
+      "image_height": 1485,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-11-29",
+      "technical_load_status": "original_retrieved_via_web_not_browser_tested",
+      "editorial_priority": 100
+    },
     {
       "type": "portrait",
       "src": "https://specials-images.forbesimg.com/imageserve/64137a04fe5a928b6b7ffb6c/Ballmer-cover/1960x0.gif?fit=scale",
