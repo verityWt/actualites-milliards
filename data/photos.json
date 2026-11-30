@@ -195,7 +195,16 @@
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_the_%E2%80%9CU.S._Leadership_in_AI%E2%80%9D_discussion%2C_Stanford_University%2C_2026.jpg",
-      "legende": "Jensen Huang à Stanford, le 9 avril 2026."
+      "legende": "Jensen Huang lors de la discussion sur l’IA à Stanford, 9 avril 2026.",
+      "original_width": 2708,
+      "original_height": 3610,
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-11-30",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
     }
   ],
   "mark-zuckerberg": [
@@ -258,7 +267,16 @@
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Bernard_Arnault.jpg",
-      "legende": "Bernard Arnault au défilé Jean-Paul Gaultier à Paris, le 6 juillet 2009 (archive)."
+      "legende": "Bernard Arnault au défilé Jean-Paul Gaultier, Paris, 6 juillet 2009 (archive).",
+      "original_width": 996,
+      "original_height": 1500,
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-11-30",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
     },
     {
       "type": "portrait",
