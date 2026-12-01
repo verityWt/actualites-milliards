@@ -301,6 +301,25 @@
   ],
   "alice-walton": [
     {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_Walton_portrait_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alice_Walton_portrait_(cropped).jpg",
+      "auteur": "Stephen Ironside",
+      "credit": "Stephen Ironside",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "legende": "Alice Walton, 5 août 2021. Recadrage par GRuban.",
+      "image_width": 888,
+      "image_height": 1180,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-01",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
+    },
+    {
       "type": "portrait",
       "src": "https://cdn.forbes.sk/uploads/2025/04/1080x1080_alice_walton.png",
       "credit": "Source : Forbes Slovaquie ; photographe non renseigné",
@@ -355,6 +374,25 @@
     }
   ],
   "gautam-adani": [
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gautam_Adani.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gautam_Adani.jpg",
+      "auteur": "Gautam Adani",
+      "credit": "Gautam Adani",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "legende": "Gautam Adani, archive de 2012.",
+      "image_width": 392,
+      "image_height": 525,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-01",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
+    },
     {
       "type": "portrait",
       "src": "https://cdn.forbes.sk/uploads/2025/04/1080x1080_adani.png",
