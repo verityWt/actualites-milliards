@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-02",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -639,6 +639,90 @@
           }
         ]
       }
+    },
+    "amancio-ortega": {
+      "sections": [
+        {
+          "heading": "Des ateliers galiciens à la distribution de vêtements",
+          "body": "Issu d'une famille ouvrière, Amancio Ortega Gaona naît en 1936 et entre jeune dans le commerce textile. La Fondation Amancio Ortega situe le commencement de son activité entrepreneuriale en 1963. Il développe ensuite une activité de confection avant de passer à la distribution avec Zara en 1975. Cette trajectoire associe progressivement production et vente au détail.",
+          "source": "https://www.faortega.org/en/institution/trustees/"
+        },
+        {
+          "heading": "La constitution du groupe Inditex",
+          "body": "Le premier magasin Zara ouvre à A Coruña en 1975. En 1985, la création d'Inditex rassemble les entreprises du groupe. Entre 1988 et 1990, Zara s'implante à Porto, New York et Paris. L'internationalisation transforme une entreprise de confection et de distribution espagnole en groupe présent sur plusieurs marchés.",
+          "source": "https://www.inditex.com/itxcomweb/bv/en/group/history"
+        },
+        {
+          "heading": "Une organisation conçue pour réagir à la demande",
+          "body": "Une enquête publiée par El País en août 2012 décrit la réactivité commerciale et industrielle du groupe. Elle souligne le recours à des fournisseurs proches des marchés européens et retrace l'expansion du réseau : 3 000 magasins en 2006, 4 000 en 2008 et 5 000 en 2010. Ces chiffres décrivent la situation historique, non le réseau actuel.",
+          "source": "https://english.elpais.com/elpais/2012/08/14/inenglish/1344945273_865076.html"
+        },
+        {
+          "heading": "Le passage à une gouvernance non exécutive",
+          "body": "Le rapport annuel 2014 d'Inditex rappelle qu'Ortega quitte la présidence du conseil le 19 juillet 2011. À la date de ce rapport, il conserve un siège d'administrateur non exécutif et une place au comité exécutif. Cette évolution distingue la direction quotidienne de l'entreprise de la position de son actionnaire fondateur.",
+          "source": "https://static.inditex.com/annual_report_2014/en/our-priorities/corporate-governance/board-of-directors.php"
+        },
+        {
+          "heading": "Pontegadea : diversification immobilière",
+          "body": "En mars 2024, Reuters rapporte que Pontegadea confirme l'achat d'un immeuble de bureaux au Luxembourg pour 175 millions d'euros. L'opération, portant sur le Royal Park, illustre la diversification du patrimoine d'investissement en dehors de l'habillement. Le montant de cette acquisition ne doit pas être confondu avec la fortune personnelle d'Ortega.",
+          "source": "https://www.reuters.com/business/zara-founder-ortega-buys-luxembourg-office-building-189-million-2024-03-22/"
+        },
+        {
+          "heading": "Fondation et transmission de responsabilités",
+          "body": "Créée en 2001 à son initiative, la Fondation Amancio Ortega constitue un volet distinct de son activité commerciale. Son site institutionnel indique qu'il siège à son conseil. La même source précise que Marta Ortega Pérez préside Inditex à titre non exécutif depuis le 1er avril 2022.",
+          "source": "https://www.faortega.org/en/institution/trustees/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1963",
+          "title": "Début de l'activité entrepreneuriale dans le textile",
+          "source": "https://www.faortega.org/en/institution/trustees/",
+          "type": "company"
+        },
+        {
+          "date": "1972",
+          "title": "Constitution de la société Confecciones Goa",
+          "source": "https://static.inditex.com/annual_report_2014/en/our-priorities/corporate-governance/board-of-directors.php",
+          "type": "company"
+        },
+        {
+          "date": "1975",
+          "title": "Ouverture du premier Zara à A Coruña",
+          "source": "https://www.inditex.com/itxcomweb/bv/en/group/history",
+          "type": "company"
+        },
+        {
+          "date": "1985",
+          "title": "Création d'Inditex comme groupe de sociétés",
+          "source": "https://www.inditex.com/itxcomweb/bv/en/group/history",
+          "type": "company"
+        },
+        {
+          "date": "2001",
+          "title": "Création de la Fondation Amancio Ortega",
+          "source": "https://www.faortega.org/en/institution/trustees/",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2011-07-19",
+          "title": "Départ de la présidence du conseil d'Inditex",
+          "source": "https://static.inditex.com/annual_report_2014/en/our-priorities/corporate-governance/board-of-directors.php",
+          "type": "governance"
+        },
+        {
+          "date": "2022-04-01",
+          "title": "Marta Ortega accède à la présidence non exécutive",
+          "source": "https://www.faortega.org/en/institution/trustees/",
+          "type": "governance"
+        },
+        {
+          "date": "2024-03-22",
+          "title": "Annonce de l'acquisition immobilière au Luxembourg",
+          "source": "https://www.reuters.com/business/zara-founder-ortega-buys-luxembourg-office-building-189-million-2024-03-22/",
+          "type": "investment"
+        }
+      ]
     }
   }
 }
