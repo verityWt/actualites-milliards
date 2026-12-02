@@ -847,6 +847,25 @@
   ],
   "warren-buffett": [
     {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_KU_Visit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg",
+      "auteur": "Mark Hirschey",
+      "credit": "Mark Hirschey",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "legende": "Warren Buffett à l’université du Kansas, 6 mai 2005. Archive recadrée et corrigée par la source.",
+      "image_width": 1395,
+      "image_height": 1700,
+      "type": "portrait",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-02",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
+    },
+    {
       "type": "portrait",
       "src": "https://observer.com/wp-content/uploads/sites/2/2023/06/Warren-Buffett.jpg?resize=2048",
       "credit": "Source : observer.com ; photographe non confirmé",
