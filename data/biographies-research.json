@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -721,6 +721,62 @@
           "title": "Annonce de l'acquisition immobilière au Luxembourg",
           "source": "https://www.reuters.com/business/zara-founder-ortega-buys-luxembourg-office-building-189-million-2024-03-22/",
           "type": "investment"
+        }
+      ]
+    },
+    "larry-ellison": {
+      "sections": [
+        {
+          "heading": "La naissance d'un éditeur de bases de données",
+          "body": "En 1977, Larry Ellison lance Software Development Laboratories avec Bob Miner et Ed Oates. La société prend le nom de Relational Software en 1979, année de commercialisation de son produit Oracle Version 2, puis adopte le nom Oracle en 1982. Le logiciel de gestion de données constitue le point de départ de cette entreprise.",
+          "source": "https://arstechnica.com/information-technology/2014/09/larry-ellison-steps-down-as-oracle-ceo/"
+        },
+        {
+          "heading": "Une longue direction de l'entreprise",
+          "body": "La notice institutionnelle d'Oracle situe le mandat de directeur général du fondateur entre 1977 et septembre 2014. Cette durée de trente-sept ans permet de distinguer deux périodes dans son parcours professionnel : celle de la direction générale et celle des responsabilités techniques et de présidence qui lui succèdent.",
+          "source": "https://www.oracle.com/corporate/executives/larry-ellison/"
+        },
+        {
+          "heading": "La répartition des responsabilités en 2014",
+          "body": "En septembre 2014, Safra Catz et Mark Hurd prennent ensemble la direction générale. Ellison conserve la présidence exécutive et la responsabilité technique, notamment les activités d'ingénierie logicielle et matérielle. Le changement modifie donc la répartition des pouvoirs sans entraîner le départ du fondateur.",
+          "source": "https://arstechnica.com/information-technology/2014/09/larry-ellison-steps-down-as-oracle-ceo/"
+        },
+        {
+          "heading": "La gouvernance au terme de l'exercice 2026",
+          "body": "Le rapport annuel d'Oracle pour l'exercice clos le 31 mai 2026 maintient Ellison aux fonctions de président exécutif et de directeur technique. Il indique également que Clayton Magouyrk et Michael Sicilia exercent les fonctions de directeurs généraux depuis septembre 2025. Ces fonctions doivent être distinguées de la détention du capital.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+        }
+      ],
+      "events": [
+        {
+          "date": "1977",
+          "title": "Création de la société à l'origine d'Oracle",
+          "type": "company",
+          "source": "https://www.oracle.com/corporate/executives/larry-ellison/"
+        },
+        {
+          "date": "1979",
+          "title": "Commercialisation du logiciel Oracle Version 2",
+          "type": "company",
+          "source": "https://arstechnica.com/information-technology/2014/09/larry-ellison-steps-down-as-oracle-ceo/"
+        },
+        {
+          "date": "1982",
+          "title": "Adoption du nom Oracle par la société",
+          "type": "company",
+          "source": "https://arstechnica.com/information-technology/2014/09/larry-ellison-steps-down-as-oracle-ceo/"
+        },
+        {
+          "date": "2014-09",
+          "title": "Passage à la présidence exécutive et à la direction technique",
+          "type": "governance",
+          "source": "https://www.oracle.com/corporate/executives/larry-ellison/"
+        },
+        {
+          "date": "2026-05-31",
+          "title": "Clôture de l'exercice confirmant les fonctions du fondateur",
+          "type": "governance",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
         }
       ]
     }
