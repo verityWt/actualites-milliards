@@ -836,6 +836,24 @@
   "larry-ellison": [
     {
       "type": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Larry_Ellison_picture.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Larry_Ellison_picture.png",
+      "credit": "Oracle PR / Hartmann Studios",
+      "auteur": "Oracle PR / Hartmann Studios",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Larry Ellison — portrait d’archive, date de prise de vue non établie.",
+      "image_width": 2264,
+      "image_height": 2376,
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-03",
+      "editorial_priority": 100
+    },
+    {
+      "type": "portrait",
       "src": "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2022/06/20/20cfe4e9-466e-443a-b267-78068903bfb6_3b396ea3.jpg",
       "credit": "Source : www.scmp.com ; photographe non confirmé",
       "licence": "Non renseignée",
