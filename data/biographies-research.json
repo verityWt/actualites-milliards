@@ -779,6 +779,130 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
         }
       ]
+    },
+    "rob-walton": {
+      "sections": [
+        {
+          "heading": "Du droit des affaires à la distribution",
+          "body": "Avant de rejoindre Walmart en 1969, Rob Walton exerce comme avocat associé à Tulsa. Ses fonctions ultérieures dans le groupe comprennent la responsabilité juridique et le secrétariat de la société. Cette formation éclaire la nature de ses premières responsabilités dans l'entreprise familiale.",
+          "source": "https://corporate.walmart.com/about/board-of-directors/rob-walton"
+        },
+        {
+          "heading": "L'entrée en Bourse et le conseil",
+          "body": "Le document préparatoire à l'assemblée générale de 2024 rappelle sa contribution aux travaux de préparation de l'introduction en Bourse de 1970. Son entrée au conseil en 1978 marque une étape distincte de son arrivée dans l'entreprise.",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-24-000078/wmt-20240424.htm"
+        },
+        {
+          "heading": "La présidence après Sam Walton",
+          "body": "Rob Walton succède à son père à la présidence du conseil en 1992. Reuters rapporte que les ventes annuelles du groupe passent d'environ 44 à 482 milliards de dollars durant cette période de présidence. Ces chiffres concernent Walmart et non le patrimoine personnel de son président.",
+          "source": "https://www.investing.com/news/stock-market-news/walmart-exchairman-rob-walton-retire-from-board-3399273"
+        },
+        {
+          "heading": "La fin des mandats au conseil",
+          "body": "Greg Penner lui succède à la présidence en 2015. Rob Walton demeure administrateur jusqu'au 5 juin 2024, date à laquelle Walmart confirme son départ lors de son assemblée annuelle. Il convient de distinguer ce retrait de la gouvernance de la détention éventuelle de titres.",
+          "source": "https://corporate.walmart.com/news/2024/06/05/walmart-announces-2024-annual-shareholders-meeting-voting-results"
+        }
+      ],
+      "events": [
+        {
+          "date": "1969",
+          "title": "Entrée de Rob Walton dans le groupe Walmart",
+          "type": "company",
+          "source": "https://corporate.walmart.com/about/board-of-directors/rob-walton"
+        },
+        {
+          "date": "1970",
+          "title": "Introduction en Bourse du groupe Walmart",
+          "type": "transaction",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-24-000078/wmt-20240424.htm"
+        },
+        {
+          "date": "1978",
+          "title": "Entrée au conseil d'administration de Walmart",
+          "type": "governance",
+          "source": "https://corporate.walmart.com/about/board-of-directors/rob-walton"
+        },
+        {
+          "date": "1992",
+          "title": "Nomination à la présidence du conseil",
+          "type": "governance",
+          "source": "https://www.investing.com/news/stock-market-news/walmart-exchairman-rob-walton-retire-from-board-3399273"
+        },
+        {
+          "date": "2015",
+          "title": "Transmission de la présidence à Greg Penner",
+          "type": "governance",
+          "source": "https://www.investing.com/news/stock-market-news/walmart-exchairman-rob-walton-retire-from-board-3399273"
+        },
+        {
+          "date": "2024-06-05",
+          "title": "Départ confirmé du conseil d'administration",
+          "type": "governance",
+          "source": "https://corporate.walmart.com/news/2024/06/05/walmart-announces-2024-annual-shareholders-meeting-voting-results"
+        }
+      ]
+    },
+    "michael-bloomberg": {
+      "sections": [
+        {
+          "heading": "Les années de formation à Wall Street",
+          "body": "Après ses études à Johns Hopkins puis à Harvard Business School, Michael Bloomberg rejoint Salomon Brothers en 1966. Il y travaille notamment dans les activités de négociation et les systèmes informatiques. La restructuration de la banque en 1981 met fin à cette première carrière.",
+          "source": "https://www.nyc.gov/assets/records/pdf/OM-MRB_REC0043_Finding%20Aid_MASTER.pdf#page=4"
+        },
+        {
+          "heading": "La création d'un service financier informatisé",
+          "body": "La société fondée en 1981 développe une offre de données et d'analyse destinée aux professionnels de la finance. Harvard Business School décrit ensuite l'élargissement de cette activité vers les médias, avec des services de radio, de télévision et d'information en ligne.",
+          "source": "https://www.hbs.edu/leadership/20th-century-leaders/details?profile=michael_r_bloomberg"
+        },
+        {
+          "heading": "Douze années à la mairie de New York",
+          "body": "Élu en novembre 2001, Bloomberg exerce trois mandats municipaux, de janvier 2002 à décembre 2013. Cette période constitue une interruption de sa première phase de direction de l'entreprise et le place à la tête de l'administration municipale.",
+          "source": "https://www.presidency.ucsb.edu/people/other/michael-bloomberg"
+        },
+        {
+          "heading": "La reconstruction et le mémorial",
+          "body": "Le mémorial du 11-Septembre indique que Bloomberg prend en charge la présidence du projet en 2006. Le mémorial ouvre en septembre 2011 et le musée en mai 2014. Cette activité institutionnelle se poursuit après la fin de son mandat municipal.",
+          "source": "https://www.911memorial.org/about/board-trustees/michael-r-bloomberg"
+        }
+      ],
+      "events": [
+        {
+          "date": "1966",
+          "title": "Entrée chez Salomon Brothers à New York",
+          "type": "company",
+          "source": "https://www.nyc.gov/assets/records/pdf/OM-MRB_REC0043_Finding%20Aid_MASTER.pdf#page=4"
+        },
+        {
+          "date": "1981",
+          "title": "Création de la société Bloomberg",
+          "type": "company",
+          "source": "https://citylab.bloomberg.org/people/michael-r-bloomberg/"
+        },
+        {
+          "date": "2002-01-01",
+          "title": "Début du premier mandat municipal à New York",
+          "type": "governance",
+          "source": "https://www.presidency.ucsb.edu/people/other/michael-bloomberg"
+        },
+        {
+          "date": "2011-09-11",
+          "title": "Ouverture du mémorial aux familles des victimes",
+          "type": "philanthropy",
+          "source": "https://www.911memorial.org/about/board-trustees/michael-r-bloomberg"
+        },
+        {
+          "date": "2013-12-31",
+          "title": "Fin du troisième mandat municipal",
+          "type": "governance",
+          "source": "https://www.presidency.ucsb.edu/people/other/michael-bloomberg"
+        },
+        {
+          "date": "2014-05",
+          "title": "Ouverture du musée du 11-Septembre",
+          "type": "philanthropy",
+          "source": "https://www.911memorial.org/about/board-trustees/michael-r-bloomberg"
+        }
+      ]
     }
   }
 }
