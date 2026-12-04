@@ -605,6 +605,16 @@
           "heading": "Fondation Michael & Susan Dell",
           "body": "Le rapport annuel de Dell Technologies mentionne la création en 1999 de la fondation familiale Michael & Susan Dell Foundation. Cette fondation poursuit des actions philanthropiques ; son existence institutionnelle est documentée indépendamment des préférences privées de ses fondateurs.",
           "source": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm"
+        },
+        {
+          "heading": "La création de PC’s Limited au Texas",
+          "body": "En 1984, alors étudiant à l’université du Texas, Michael Dell crée PC’s Limited avec un capital initial de mille dollars selon la chronologie de son entreprise. Il abandonne ses études après sa première année pour se consacrer à la société. Celle-ci ouvre une filiale britannique en 1987 puis entre en Bourse en 1988.",
+          "source": "https://www.dell.com/en-us/learn/our-company/lp/timeline"
+        },
+        {
+          "heading": "La gestion du patrimoine familial",
+          "body": "La fondation Michael & Susan Dell indique que Michael Dell crée MSD Capital en 1998. Cette structure, aujourd’hui appelée DFO Management selon cette source, gère les capitaux de la famille. Son existence ne permet pas de déduire la composition ou la valeur actuelle du portefeuille.",
+          "source": "https://www.dell.org/employee/michael-dell/"
         }
       ],
       "events": [
@@ -619,6 +629,24 @@
           "title": "Retour de Dell Technologies sur les marchés publics",
           "type": "company",
           "source": "https://www.dell.com/en-us/learn/our-company/lp/who-we-are/michael-dell"
+        },
+        {
+          "date": "1984",
+          "title": "Création de PC’s Limited par Michael Dell",
+          "type": "company",
+          "source": "https://www.dell.com/en-us/learn/our-company/lp/timeline"
+        },
+        {
+          "date": "1988",
+          "title": "Première introduction en Bourse de Dell",
+          "type": "transaction",
+          "source": "https://www.dell.com/en-us/learn/our-company/lp/timeline"
+        },
+        {
+          "date": "1998",
+          "title": "Création de la société de gestion MSD Capital",
+          "type": "investment",
+          "source": "https://www.dell.org/employee/michael-dell/"
         }
       ],
       "personal": {
@@ -1208,6 +1236,56 @@
           "title": "Ouverture du musée du 11-Septembre",
           "type": "philanthropy",
           "source": "https://www.911memorial.org/about/board-trustees/michael-r-bloomberg"
+        }
+      ]
+    },
+    "jim-walton": {
+      "sections": [
+        {
+          "heading": "Une activité bancaire régionale",
+          "body": "La documentation de Walmart publiée en 2014 situe en 1990 le début des responsabilités de Jim Walton à la tête d’Arvest Bank Group. Le groupe bancaire exerce alors dans quatre États américains. Cette carrière relève de la finance régionale, distincte de la gestion des magasins Walmart.",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0001308179-14-000196/lwmt2014_def14a.htm"
+        },
+        {
+          "heading": "Des responsabilités dans la presse locale",
+          "body": "À partir de 1982, Jim Walton préside également Community Publishers, selon la notice de gouvernance de 2014. Cette entreprise exploite des journaux dans plusieurs États du centre des États-Unis, dont l’Arkansas et le Missouri.",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0001308179-14-000196/lwmt2014_def14a.htm"
+        },
+        {
+          "heading": "Entrée au conseil de Walmart",
+          "body": "Le conseil nomme Jim Walton le 29 septembre 2005 pour pourvoir le siège laissé vacant par son frère John. Le communiqué du lendemain précise qu’il conserve parallèlement ses responsabilités bancaires. Arvest déclarait alors 7,5 milliards de dollars d’actifs, un montant institutionnel distinct de son patrimoine personnel.",
+          "source": "https://www.sec.gov/Archives/edgar/data/104169/000116923205004808/d65522_ex99-2.htm"
+        },
+        {
+          "heading": "Transmission du mandat familial",
+          "body": "En avril 2016, Reuters rapporte que Jim Walton doit quitter le conseil après onze années de mandat. Son fils Steuart est proposé comme administrateur lors de la réorganisation qui doit suivre l’assemblée du 3 juin. Cette transition concerne la représentation au conseil et ne documente pas un transfert de patrimoine.",
+          "source": "https://www.investing.com/news/stock-market-news/wal-mart-shrinks-board-to-12%2C-founder%27s-son-to-retire-396890"
+        }
+      ],
+      "events": [
+        {
+          "date": "1982",
+          "title": "Début de la présidence de Community Publishers",
+          "type": "governance",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0001308179-14-000196/lwmt2014_def14a.htm"
+        },
+        {
+          "date": "1990",
+          "title": "Début des responsabilités à la tête d’Arvest Bank Group",
+          "type": "governance",
+          "source": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0001308179-14-000196/lwmt2014_def14a.htm"
+        },
+        {
+          "date": "2005-09-29",
+          "title": "Nomination au conseil d’administration de Walmart",
+          "type": "governance",
+          "source": "https://www.sec.gov/Archives/edgar/data/104169/000116923205004808/d65522_ex99-2.htm"
+        },
+        {
+          "date": "2016-04-20",
+          "title": "Annonce du retrait prévu du conseil de Walmart",
+          "type": "governance",
+          "source": "https://www.investing.com/news/stock-market-news/wal-mart-shrinks-board-to-12%2C-founder%27s-son-to-retire-396890"
         }
       ]
     }
