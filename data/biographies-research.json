@@ -1288,6 +1288,62 @@
           "source": "https://www.investing.com/news/stock-market-news/wal-mart-shrinks-board-to-12%2C-founder%27s-son-to-retire-396890"
         }
       ]
+    },
+    "carlos-slim-helu": {
+      "sections": [
+        {
+          "heading": "Formation et premières entreprises",
+          "body": "Diplômé en génie civil de l’UNAM en 1961, Carlos Slim se tourne vers la finance et les entreprises. En 1965, il constitue Inversora Bursátil et investit dans les boissons et l’immobilier. Ces activités précèdent la constitution de son conglomérat.",
+          "source": "https://carlosslim.com/biografia_ing.html"
+        },
+        {
+          "heading": "Diversification industrielle au Mexique",
+          "body": "En 1980, Grupo Galas, devenu Grupo Carso, rassemble des activités industrielles, minières et commerciales. Pendant la crise mexicaine de 1982, Slim poursuit ses acquisitions, notamment dans les pneumatiques et la distribution.",
+          "source": "https://carlosslim.com/biografia_ing.html"
+        },
+        {
+          "heading": "La privatisation de Telmex",
+          "body": "En décembre 1990, un consortium réunissant Grupo Carso, France Télécom et Southwestern Bell obtient le contrôle de Telmex pour 1,76 milliard de dollars. Goldman Sachs, conseiller de la transaction, documente ensuite les placements internationaux de titres en 1991 et 1992.",
+          "source": "https://www.goldmansachs.com/our-firm/history/moments/1990-telmex-privatization"
+        },
+        {
+          "heading": "Séparation des activités mobiles",
+          "body": "Le rapport annuel 2010 de Telmex indique qu’en septembre 2000, ses activités mobiles mexicaines et ses opérations étrangères de l’époque sont transférées à América Móvil. Cette scission distingue les activités de téléphonie fixe de celles confiées au nouvel ensemble.",
+          "source": "https://downloads.telmex.com/pdf/form20F2010.pdf#page=19"
+        }
+      ],
+      "events": [
+        {
+          "date": "1961",
+          "title": "Diplôme de génie civil à l’UNAM",
+          "source": "https://carlosslim.com/biografia_ing.html",
+          "type": "company"
+        },
+        {
+          "date": "1965",
+          "title": "Constitution de la société Inversora Bursátil",
+          "source": "https://carlosslim.com/biografia_ing.html",
+          "type": "company"
+        },
+        {
+          "date": "1980",
+          "title": "Constitution de Grupo Galas, futur Grupo Carso",
+          "source": "https://carlosslim.com/biografia_ing.html",
+          "type": "company"
+        },
+        {
+          "date": "1990-12",
+          "title": "Acquisition du contrôle de Telmex par le consortium",
+          "source": "https://www.goldmansachs.com/our-firm/history/moments/1990-telmex-privatization",
+          "type": "transaction"
+        },
+        {
+          "date": "2000-09",
+          "title": "Transfert des activités mobiles à América Móvil",
+          "source": "https://downloads.telmex.com/pdf/form20F2010.pdf#page=19",
+          "type": "transaction"
+        }
+      ]
     }
   }
 }
