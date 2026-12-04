@@ -14,6 +14,16 @@
           "heading": "Gouvernance et limites de l'information patrimoniale",
           "body": "Alphabet précisait en décembre 2019 que Larry Page et Sergey Brin demeuraient actionnaires et membres du conseil. Cette source établit leur position à cette date, mais ne permet pas à elle seule de déterminer leurs participations actuelles ou leur fortune en temps réel.",
           "source": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx"
+        },
+        {
+          "heading": "Des études au prototype de recherche",
+          "body": "Formé à l’ingénierie à l’université du Michigan puis à l’informatique à Stanford, Larry Page rencontre Sergey Brin en 1995. Leur projet universitaire exploite les liens entre pages pour classer les résultats de recherche. Le prototype précède la création de la société commerciale.",
+          "source": "https://about.google/company-info/our-story/?hl=en-US"
+        },
+        {
+          "heading": "Deux périodes à la direction de Google",
+          "body": "Page dirige Google dès septembre 1998, puis prend en charge les produits de juillet 2001 à avril 2011. Il reprend alors la direction générale, qu’il conserve jusqu’à la réorganisation d’octobre 2015. Le document réglementaire de 2021 distingue ces mandats de sa fonction d’administrateur.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm"
         }
       ],
       "events": [
@@ -21,6 +31,36 @@
           "date": "2019-12-03",
           "title": "Annonce du départ de Larry Page de la direction générale d’Alphabet",
           "source": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx",
+          "type": "governance"
+        },
+        {
+          "date": "1995",
+          "title": "Rencontre avec Sergey Brin à Stanford",
+          "source": "https://about.google/company-info/our-story/?hl=en-US",
+          "type": "company"
+        },
+        {
+          "date": "1998-09",
+          "title": "Création de Google et début du mandat de directeur général",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "company"
+        },
+        {
+          "date": "2001-07",
+          "title": "Prise de responsabilité des produits de Google",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2011-04",
+          "title": "Retour à la direction générale de Google",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2015-10",
+          "title": "Nomination à la direction générale d’Alphabet",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
           "type": "governance"
         }
       ]
@@ -36,6 +76,16 @@
           "heading": "Transition de gouvernance en 2019",
           "body": "Le 3 décembre 2019, Alphabet a annoncé le départ de Sergey Brin de sa fonction de président, simultanément au départ de Larry Page de la direction générale. Le groupe indiquait alors qu’ils restaient cofondateurs, actionnaires et administrateurs.",
           "source": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx"
+        },
+        {
+          "heading": "Formation scientifique et recherche universitaire",
+          "body": "Sergey Brin étudie les mathématiques et l’informatique à l’université du Maryland avant de poursuivre ses études à Stanford. Sa rencontre avec Larry Page en 1995 débouche sur un projet commun de recherche documentaire utilisant la structure des liens du Web.",
+          "source": "https://about.google/company-info/our-story/?hl=en-US"
+        },
+        {
+          "heading": "Responsabilités techniques et présidence du groupe",
+          "body": "Après la création de Google, Brin exerce des responsabilités de présidence et de direction du conseil jusqu’en juillet 2001. Il se consacre ensuite à la technologie avant de reprendre la présidence de Google en mai 2011. En octobre 2015, il devient président d’Alphabet.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm"
         }
       ],
       "events": [
@@ -43,6 +93,36 @@
           "date": "2019-12-03",
           "title": "Annonce du départ de Sergey Brin de la présidence d’Alphabet",
           "source": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx",
+          "type": "governance"
+        },
+        {
+          "date": "1995",
+          "title": "Rencontre avec Larry Page à Stanford",
+          "source": "https://about.google/company-info/our-story/?hl=en-US",
+          "type": "company"
+        },
+        {
+          "date": "1998-09",
+          "title": "Cofondation de Google et entrée au conseil",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "company"
+        },
+        {
+          "date": "2001-07",
+          "title": "Prise de responsabilité de la technologie",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2011-05",
+          "title": "Retour à la présidence de Google",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2015-10",
+          "title": "Nomination à la présidence d’Alphabet",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817921000256/lgoog2021_def14a.htm",
           "type": "governance"
         }
       ]
