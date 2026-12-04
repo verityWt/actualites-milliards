@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -1454,6 +1454,62 @@
           "title": "Succession de Bill Gates à la direction générale",
           "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15",
           "type": "governance"
+        }
+      ]
+    },
+    "changpeng-zhao": {
+      "sections": [
+        {
+          "heading": "Création et expansion de Binance",
+          "body": "Changpeng Zhao fonde Binance en 2017. La plateforme attire notamment des opérateurs réalisant des volumes importants sur les marchés des actifs numériques. Le ministère américain de la Justice décrit cette expansion internationale dans son communiqué du 21 novembre 2023.",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+        },
+        {
+          "heading": "Développement du marché américain",
+          "body": "En 2019, Binance annonce une restriction de l'accès des clients américains et lance Binance.US. Les documents judiciaires indiquent cependant que le groupe a cherché à conserver une partie de sa clientèle américaine sur la plateforme internationale.",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+        },
+        {
+          "heading": "Accord judiciaire et départ de la direction",
+          "body": "Le 21 novembre 2023, Zhao reconnaît un manquement à ses obligations en matière de lutte contre le blanchiment et quitte la direction générale. Les sanctions financières de plus de quatre milliards de dollars annoncées ce jour-là concernent la société Binance et doivent être distinguées de son patrimoine personnel.",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+        },
+        {
+          "heading": "Grâce présidentielle et conséquences réglementaires",
+          "body": "Le président Donald Trump accorde à Zhao une grâce fédérale pleine et inconditionnelle le 21 octobre 2025. Le régulateur financier du Michigan a ensuite annulé son interdiction professionnelle de 2024 en raison de cette grâce. Ces décisions ne permettent pas de déduire la valeur actuelle de ses participations.",
+          "source": "https://www.michigan.gov/difs/-/media/Project/Websites/difs/DO/2026/March/Changpeng_Zhao_24-17866.pdf?rev=4bdc8a6e0da347e3b58e57dd9cb8253b#page=2"
+        }
+      ],
+      "events": [
+        {
+          "date": "2017",
+          "title": "Création de la plateforme Binance",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution",
+          "type": "company"
+        },
+        {
+          "date": "2019",
+          "title": "Lancement de la plateforme Binance.US",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution",
+          "type": "company"
+        },
+        {
+          "date": "2023-11-21",
+          "title": "Plaidoyer de culpabilité et départ de la direction générale",
+          "source": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution",
+          "type": "governance"
+        },
+        {
+          "date": "2024-08-28",
+          "title": "Interdiction professionnelle prononcée par le régulateur du Michigan",
+          "source": "https://www.michigan.gov/difs/-/media/Project/Websites/difs/DO/2026/March/Changpeng_Zhao_24-17866.pdf?rev=4bdc8a6e0da347e3b58e57dd9cb8253b#page=2",
+          "type": "regulation"
+        },
+        {
+          "date": "2025-10-21",
+          "title": "Grâce présidentielle fédérale pleine et inconditionnelle",
+          "source": "https://www.justice.gov/pardon/media/1416576/dl#page=1",
+          "type": "regulation"
         }
       ]
     }
