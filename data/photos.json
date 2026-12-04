@@ -986,6 +986,25 @@
   "michael-bloomberg": [
     {
       "type": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mayor_Michael_Bloomberg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mayor_Michael_Bloomberg.jpg",
+      "credit": "Rubenstein",
+      "auteur": "Rubenstein",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Michael Bloomberg, maire de New York, 3 août 2007 (date déclarée par la source).",
+      "image_width": 1800,
+      "image_height": 2700,
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-04",
+      "technical_load_status": "loaded",
+      "editorial_priority": 100
+    },
+    {
+      "type": "portrait",
       "src": "https://assets.bbhub.io/dotorg/sites/64/2019/10/mrb-photo1.jpg",
       "credit": "Source : www.bloomberg.org ; photographe non confirmé",
       "licence": "Non renseignée",
