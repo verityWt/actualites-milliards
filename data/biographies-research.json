@@ -308,14 +308,54 @@
           "heading": "Structure et responsabilités actuelles",
           "body": "La page de gouvernance de LVMH présente Bernard Arnault comme président-directeur général. Les organes de gouvernance, les entités du groupe et les participations doivent être distingués de ses liens familiaux ou personnels.",
           "source": "https://www.lvmh.com/fr/notre-groupe/notre-gouvernance"
+        },
+        {
+          "heading": "De la construction aux maisons de luxe",
+          "body": "La prise de responsabilités chez Ferret-Savinel précède le changement de secteur de 1984, lorsque Bernard Arnault prend la direction de Financière Agache et de Christian Dior. La réorganisation privilégie les marques de prestige, avec Dior au centre du projet industriel.",
+          "source": "https://www.lvmh.com/fr/notre-groupe/notre-gouvernance/bernard-arnault"
+        },
+        {
+          "heading": "Expansion du portefeuille de maisons",
+          "body": "Le Journal des Arts retrace plusieurs étapes de la diversification de LVMH : Kenzo en 1993, Guerlain en 1994 et Sephora en 1997. Ces acquisitions étendent le périmètre du groupe à la mode, aux parfums et à la distribution spécialisée.",
+          "source": "https://www.lejournaldesarts.fr/personnalite/bernard-arnault-494"
         }
       ],
       "events": [
+        {
+          "date": "1974",
+          "title": "Prise de la direction de la construction chez Ferret-Savinel",
+          "source": "https://www.lvmh.com/fr/notre-groupe/notre-gouvernance/bernard-arnault",
+          "type": "governance"
+        },
+        {
+          "date": "1978",
+          "title": "Nomination à la présidence de Ferret-Savinel",
+          "source": "https://www.lvmh.com/fr/notre-groupe/notre-gouvernance/bernard-arnault",
+          "type": "governance"
+        },
+        {
+          "date": "1984",
+          "title": "Prise de direction de Financière Agache et Christian Dior",
+          "source": "https://www.lvmh.com/fr/notre-groupe/notre-gouvernance/bernard-arnault",
+          "type": "governance"
+        },
         {
           "date": "1989",
           "title": "Début de la direction de LVMH par Bernard Arnault selon l’histoire officielle du groupe",
           "source": "https://www.lvmh.com/fr/notre-groupe/notre-histoire",
           "type": "governance"
+        },
+        {
+          "date": "1994",
+          "title": "Acquisition de Guerlain par LVMH",
+          "source": "https://www.lejournaldesarts.fr/personnalite/bernard-arnault-494",
+          "type": "transaction"
+        },
+        {
+          "date": "1997",
+          "title": "Acquisition de Sephora par LVMH",
+          "source": "https://www.lejournaldesarts.fr/personnalite/bernard-arnault-494",
+          "type": "transaction"
         }
       ]
     },
