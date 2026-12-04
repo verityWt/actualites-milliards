@@ -530,6 +530,21 @@
           "heading": "Passage à la présidence honoraire en septembre 2026",
           "body": "Le communiqué de Berkshire Hathaway du 18 septembre 2026 annonce la démission de Warren Buffett de la présidence du conseil d’administration et la nomination de Howard Buffett à cette fonction. Warren Buffett devient président honoraire et reste administrateur. La succession de la présidence est distincte de celle du directeur général.",
           "source": "https://www.berkshirehathaway.com/news/sep1826.pdf"
+        },
+        {
+          "heading": "Formation et naissance de la société d’investissement",
+          "body": "Après des études de gestion au Nebraska, Buffett poursuit sa formation à Columbia auprès de Benjamin Graham. Il revient à Omaha et constitue en 1956 Buffett Partnership Ltd., une structure de placement qui précède son contrôle de Berkshire Hathaway. Cette période explique les origines de son activité d’investisseur professionnel.",
+          "source": "https://www.biography.com/business-leaders/warren-buffett"
+        },
+        {
+          "heading": "Du textile au groupe diversifié",
+          "body": "En 1965, Buffett prend le contrôle majoritaire de Berkshire Hathaway, alors entreprise textile. La société devient progressivement un groupe diversifié. Son parcours est notamment lié à Coca-Cola, dont Berkshire est devenu un actionnaire important et au conseil de laquelle Buffett a siégé pendant dix-sept ans.",
+          "source": "https://www.coca-colacompany.com/media-center/Warren-Buffett-1930-2026"
+        },
+        {
+          "heading": "Décès et continuité de Berkshire Hathaway",
+          "body": "Le 1er décembre 2026, Berkshire Hathaway annonce le décès de son président honoraire à 96 ans. Le communiqué distingue cet événement de la succession exécutive déjà intervenue et annonce un hommage lors de la prochaine assemblée annuelle. Il ne précise pas la répartition définitive du patrimoine successoral.",
+          "source": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
         }
       ],
       "events": [
@@ -544,6 +559,24 @@
           "title": "Howard Buffett est nommé président du conseil ; Warren Buffett devient président honoraire",
           "type": "governance",
           "source": "https://www.berkshirehathaway.com/news/sep1826.pdf"
+        },
+        {
+          "date": "1956",
+          "title": "Création de Buffett Partnership Ltd. à Omaha",
+          "source": "https://www.biography.com/business-leaders/warren-buffett",
+          "type": "company"
+        },
+        {
+          "date": "1965",
+          "title": "Prise de contrôle majoritaire de Berkshire Hathaway",
+          "source": "https://www.coca-colacompany.com/media-center/Warren-Buffett-1930-2026",
+          "type": "transaction"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Annonce officielle du décès de Warren Buffett par Berkshire Hathaway",
+          "source": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1",
+          "type": "governance"
         }
       ],
       "personal": {
