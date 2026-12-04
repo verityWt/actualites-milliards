@@ -226,6 +226,16 @@
           "heading": "Gouvernance attestée en octobre 2026",
           "body": "Une déclaration déposée à la SEC en octobre 2026 identifie Mark Zuckerberg comme fondateur, président et directeur général de Meta. Ce document permet de dater sa fonction et doit être consulté pour les informations de gouvernance qu’il contient.",
           "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066710/meta-20261021.htm"
+        },
+        {
+          "heading": "Le passage au mobile et le modèle publicitaire",
+          "body": "En juillet 2012, Zuckerberg présente le mobile, la plateforme et la publicité sociale comme des priorités de Facebook. Au 30 juin, le groupe déclare 955 millions d’utilisateurs actifs mensuels, dont 543 millions sur mobile. La publicité représente alors 84 % du chiffre d’affaires trimestriel. Ces données historiques éclairent les choix commerciaux du dirigeant à cette période.",
+          "source": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-Reports-Second-Quarter-2012-Results/default.aspx"
+        },
+        {
+          "heading": "Une nouvelle identité pour le groupe en 2021",
+          "body": "Le 28 octobre 2021, Zuckerberg présente Meta lors de la conférence Connect. La nouvelle marque rassemble les applications et technologies du groupe. Le dirigeant expose une orientation vers les usages immersifs et les technologies de réalité augmentée et virtuelle. Cette annonce documente une ambition industrielle à cette date, sans établir sa réussite commerciale ultérieure.",
+          "source": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
         }
       ],
       "events": [
@@ -240,6 +250,18 @@
           "title": "Déclaration réglementaire identifiant Zuckerberg comme dirigeant de Meta",
           "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066710/meta-20261021.htm",
           "type": "governance"
+        },
+        {
+          "date": "2012-07-26",
+          "title": "Présentation des résultats trimestriels et des priorités mobiles",
+          "source": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-Reports-Second-Quarter-2012-Results/default.aspx",
+          "type": "company"
+        },
+        {
+          "date": "2021-10-28",
+          "title": "Présentation de la nouvelle marque Meta à Connect",
+          "source": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/",
+          "type": "company"
         }
       ],
       "personal": {
