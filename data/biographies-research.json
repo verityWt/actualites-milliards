@@ -1344,6 +1344,62 @@
           "type": "transaction"
         }
       ]
+    },
+    "alice-walton": {
+      "sections": [
+        {
+          "heading": "Formation et constitution d’une collection",
+          "body": "Diplômée de Trinity University, Alice Walton constitue au fil des années une collection d’art américain. Elle en fait don pour former le fonds initial de Crystal Bridges, tandis que sa famille fournit le terrain du musée à Bentonville, dans l’Arkansas.",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton"
+        },
+        {
+          "heading": "Un musée gratuit dans l’Arkansas",
+          "body": "En 2005, Walton crée Crystal Bridges sous forme d’organisme sans but lucratif. Le bâtiment conçu par Moshe Safdie accueille le public à partir du 11 novembre 2011. La gratuité de l’entrée permet de dissocier l’accès aux collections permanentes du prix d’un billet.",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton"
+        },
+        {
+          "heading": "La circulation des collections américaines",
+          "body": "En 2017, elle crée Art Bridges Foundation. Cette institution travaille avec des musées américains pour diffuser des œuvres auprès de collectivités qui disposent de moins de ressources culturelles. Elle possède également sa propre collection.",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton"
+        },
+        {
+          "heading": "Investissement philanthropique dans la santé",
+          "body": "L’American Academy of Arts and Sciences retrace la création du Heartland Whole Health Institute en 2019 et celle de l’école de médecine Alice L. Walton en 2021. Cette dernière associe enseignement médical, sciences humaines et arts dans son cursus de quatre ans.",
+          "source": "https://www.amacad.org/person/alice-l-walton"
+        }
+      ],
+      "events": [
+        {
+          "date": "2005",
+          "title": "Création du musée Crystal Bridges",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2011-11-11",
+          "title": "Ouverture au public du musée Crystal Bridges",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2017",
+          "title": "Création de la fondation Art Bridges",
+          "source": "https://crystalbridges.org/about/leadership/alice-walton",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2019",
+          "title": "Création du Heartland Whole Health Institute",
+          "source": "https://www.amacad.org/person/alice-l-walton",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2021",
+          "title": "Fondation de l’école de médecine Alice L. Walton",
+          "source": "https://www.amacad.org/person/alice-l-walton",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
