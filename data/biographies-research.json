@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -228,8 +228,78 @@
       ]
     },
     "elon-musk": {
-      "sections": [],
-      "events": [],
+      "sections": [
+        {
+          "heading": "Des logiciels aux paiements électroniques",
+          "body": "Avant ses activités spatiales et automobiles, Elon Musk a participé à la création de Zip2, fournisseur de services informatiques pour entreprises, puis de PayPal. Compaq a acquis Zip2 en mars 1999 et eBay a acquis PayPal en octobre 2002. Ces opérations ne permettent pas de déduire directement son patrimoine personnel.",
+          "source": "https://ir.tesla.com/corporate/elon-musk"
+        },
+        {
+          "heading": "SpaceX et le transport spatial habité",
+          "body": "Le 30 mai 2020, la NASA a annoncé le lancement de la mission expérimentale Demo-2 à bord du Crew Dragon de SpaceX. Cette mission marque la reprise des lancements d’astronautes depuis le territoire américain dans le cadre du programme commercial de transport d’équipages de la NASA.",
+          "source": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+        },
+        {
+          "heading": "Tesla : de l’administration à la direction générale",
+          "body": "Musk siège au conseil de Tesla depuis 2004 et dirige l’entreprise depuis octobre 2008. Le document de gouvernance publié en 2026 rappelle que son mandat a couvert le passage de Tesla en Bourse en 2010 et son expansion industrielle. Les responsabilités de direction doivent être distinguées de la valeur fluctuante de ses actions.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf#page=22"
+        },
+        {
+          "heading": "Diversification des activités entrepreneuriales",
+          "body": "La notice institutionnelle de Tesla mentionne ses activités chez SolarCity, dont il a présidé le conseil de juillet 2006 jusqu’au rachat par Tesla en novembre 2016, ainsi que sa participation à la création de Neuralink et de The Boring Company. Ces entreprises relèvent de secteurs distincts.",
+          "source": "https://ir.tesla.com/corporate/elon-musk"
+        }
+      ],
+      "events": [
+        {
+          "date": "1999-03",
+          "title": "Acquisition de Zip2 par Compaq",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "transaction"
+        },
+        {
+          "date": "2002-05",
+          "title": "Début des responsabilités de direction chez SpaceX",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "governance"
+        },
+        {
+          "date": "2002-10",
+          "title": "Acquisition de PayPal par eBay",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "transaction"
+        },
+        {
+          "date": "2004-04",
+          "title": "Entrée au conseil d’administration de Tesla",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "governance"
+        },
+        {
+          "date": "2008-10",
+          "title": "Prise de fonction à la direction générale de Tesla",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "governance"
+        },
+        {
+          "date": "2010",
+          "title": "Introduction en Bourse de Tesla",
+          "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf#page=22",
+          "type": "company"
+        },
+        {
+          "date": "2016-11",
+          "title": "Acquisition de SolarCity par Tesla",
+          "source": "https://ir.tesla.com/corporate/elon-musk",
+          "type": "transaction"
+        },
+        {
+          "date": "2020-05-30",
+          "title": "Lancement de la mission habitée expérimentale Demo-2",
+          "source": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/",
+          "type": "company"
+        }
+      ],
       "personal": {
         "preferences": [
           {
