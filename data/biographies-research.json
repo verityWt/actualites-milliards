@@ -1400,6 +1400,62 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "steve-ballmer": {
+      "sections": [
+        {
+          "heading": "Les débuts commerciaux chez Microsoft",
+          "body": "Recruté en 1980 par Bill Gates, Steve Ballmer devient le premier responsable commercial et administratif de Microsoft. Il participe aux négociations avec IBM autour du système d’exploitation de ses ordinateurs. Cette étape précède son accession aux fonctions de direction des divisions techniques.",
+          "source": "https://news.microsoft.com/announcement/steve-ballmer-named-ceo/"
+        },
+        {
+          "heading": "Une ascension dans les divisions opérationnelles",
+          "body": "Les documents réglementaires de Microsoft retracent une progression interne : Ballmer dirige les logiciels systèmes à partir de 1984, puis prend en février 1992 la responsabilité des ventes et du support. En juillet 1998, il accède à la présidence de la société, avant de succéder à Gates à la direction générale.",
+          "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15"
+        },
+        {
+          "heading": "La direction générale et la diversification",
+          "body": "Nommé directeur général en janvier 2000, Ballmer supervise une période pendant laquelle Microsoft élargit ses activités au-delà des logiciels pour ordinateurs personnels. Le groupe lance notamment la première Xbox et investit dans les services informatiques en nuage. Ces décisions relèvent de la stratégie de l’entreprise et ne constituent pas une mesure de son patrimoine personnel.",
+          "source": "https://news.microsoft.com/announcement/steve-ballmer-named-ceo/"
+        },
+        {
+          "heading": "Les activités après Microsoft",
+          "body": "Après sa carrière dans les logiciels, Ballmer prend la présidence des Los Angeles Clippers. Sa biographie publiée par le club mentionne également USAFacts et Ballmer Group, deux initiatives distinctes consacrées respectivement aux données publiques et à la mobilité économique des familles.",
+          "source": "https://www.nba.com/clippers/steve-ballmer"
+        }
+      ],
+      "events": [
+        {
+          "date": "1980",
+          "title": "Entrée chez Microsoft comme premier responsable des affaires commerciales",
+          "source": "https://news.microsoft.com/announcement/steve-ballmer-named-ceo/",
+          "type": "company"
+        },
+        {
+          "date": "1984",
+          "title": "Début des responsabilités dans la division des logiciels systèmes",
+          "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15",
+          "type": "governance"
+        },
+        {
+          "date": "1992-02",
+          "title": "Nomination à la direction des ventes et du support",
+          "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15",
+          "type": "governance"
+        },
+        {
+          "date": "1998-07",
+          "title": "Nomination à la présidence de Microsoft",
+          "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15",
+          "type": "governance"
+        },
+        {
+          "date": "2000-01",
+          "title": "Succession de Bill Gates à la direction générale",
+          "source": "https://microsoft.gcs-web.com/static-files/e94a00a3-6b17-4a5b-a793-a9e5a11f7365#page=15",
+          "type": "governance"
+        }
+      ]
     }
   }
 }
