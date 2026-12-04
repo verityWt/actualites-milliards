@@ -143,6 +143,16 @@
           "heading": "Blue Origin et autres activités publiques",
           "body": "La biographie publiée par Amazon cite Jeff Bezos comme fondateur de Blue Origin et propriétaire du Washington Post. Ces activités sont présentées séparément d’Amazon, sans inférer de lien juridique entre les sociétés.",
           "source": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+        },
+        {
+          "heading": "Formation scientifique et premiers mandats",
+          "body": "Diplômé de Princeton en 1986 en génie électrique et informatique, Bezos fonde Amazon huit ans plus tard. Le rapport annuel 2025 distingue ses fonctions de président de la société, de président du conseil et de directeur général : ces mandats ne commencent pas tous à la même date. Il exerce notamment la direction générale à partir de mai 1996.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        },
+        {
+          "heading": "Deux programmes philanthropiques distincts",
+          "body": "La notice institutionnelle d’Amazon distingue le Bezos Earth Fund, consacré au soutien d’organisations œuvrant pour la nature, du Bezos Day One Fund, qui finance notamment des organismes venant en aide aux familles sans logement et des établissements préscolaires. Ces programmes ne constituent pas une mesure de sa fortune personnelle.",
+          "source": "https://ir.aboutamazon.com/officers-and-directors/person-details/?trk=article-ssr-frontend-pulse_little-text-block"
         }
       ],
       "events": [
@@ -155,6 +165,24 @@
         {
           "date": "2021-07",
           "title": "Jeff Bezos devient président exécutif d’Amazon",
+          "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "type": "governance"
+        },
+        {
+          "date": "1986",
+          "title": "Diplôme en génie électrique et informatique à Princeton",
+          "source": "https://ir.aboutamazon.com/officers-and-directors/person-details/?trk=article-ssr-frontend-pulse_little-text-block",
+          "type": "company"
+        },
+        {
+          "date": "1996-05",
+          "title": "Début du mandat de directeur général d’Amazon",
+          "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2000-10",
+          "title": "Reprise de la fonction de président de la société Amazon",
           "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
           "type": "governance"
         }
