@@ -370,6 +370,16 @@
           "heading": "Démission annoncée le 12 novembre 2026",
           "body": "Le conseil de NVIDIA a annoncé le 12 novembre 2026 que Jensen Huang avait quitté, avec effet immédiat, ses fonctions de président, directeur général et administrateur. Colette Kress a été nommée directrice générale par intérim et Harvey C. Jones président du conseil. Ce communiqué remplace les anciennes indications sur ses fonctions.",
           "source": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+        },
+        {
+          "heading": "Formation en génie électrique",
+          "body": "Après des études à Oregon State University, Jensen Huang obtient en 1992 un master en génie électrique à Stanford. Cette formation précède la création de NVIDIA l’année suivante. Stanford retrace également son soutien philanthropique à son école d’ingénieurs.",
+          "source": "https://engineering.stanford.edu/about/history/heroes/2018-heroes/jensen-huang"
+        },
+        {
+          "heading": "Du graphisme aux calculs scientifiques",
+          "body": "NVIDIA lance sa génération de processeurs graphiques en 1999. En 2006, CUDA ouvre leurs capacités de calcul parallèle aux applications scientifiques. En 2012, les processeurs de NVIDIA contribuent aux travaux sur AlexNet, un jalon de la reconnaissance d’images par apprentissage profond.",
+          "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
         }
       ],
       "events": [
@@ -384,6 +394,30 @@
           "title": "Démission de Jensen Huang de ses fonctions de président, directeur général et administrateur de NVIDIA",
           "source": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
           "type": "governance"
+        },
+        {
+          "date": "1992",
+          "title": "Obtention du master en génie électrique à Stanford",
+          "source": "https://engineering.stanford.edu/about/history/heroes/2018-heroes/jensen-huang",
+          "type": "company"
+        },
+        {
+          "date": "1999",
+          "title": "Lancement de la génération GPU de NVIDIA",
+          "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+          "type": "company"
+        },
+        {
+          "date": "2006",
+          "title": "Présentation de l’architecture de calcul CUDA",
+          "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+          "type": "company"
+        },
+        {
+          "date": "2012",
+          "title": "Utilisation des GPU NVIDIA pour AlexNet",
+          "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+          "type": "company"
         }
       ],
       "speechSamples": [
