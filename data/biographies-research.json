@@ -1512,6 +1512,68 @@
           "type": "regulation"
         }
       ]
+    },
+    "francoise-bettencourt-meyers": {
+      "sections": [
+        {
+          "heading": "Une héritière engagée dans la gouvernance industrielle",
+          "body": "Petite-fille du fondateur de L’Oréal, Eugène Schueller, et fille de Liliane Bettencourt, Françoise Bettencourt Meyers rejoint le conseil du groupe en 1997. Elle accède à sa vice-présidence en 2020 et participe notamment aux comités chargés de la stratégie, des nominations et des rémunérations, selon le rapport de 2024.",
+          "source": "https://www.loreal-finance.com/eng/2024-universal-registration-document/en/article/66/"
+        },
+        {
+          "heading": "La gestion du patrimoine par Téthys",
+          "body": "Le 31 janvier 2012, elle prend la présidence de la holding familiale Téthys. Le rapport de L’Oréal pour 2024 la présente également à la tête du conseil de surveillance de Téthys Invest. Ces mandats distinguent la gestion des participations familiales des responsabilités opérationnelles au sein du groupe cosmétique.",
+          "source": "https://www.loreal-finance.com/eng/2024-universal-registration-document/en/article/66/"
+        },
+        {
+          "heading": "Un engagement philanthropique de longue durée",
+          "body": "En 1987, elle crée avec ses parents la Fondation Bettencourt Schueller, reconnue d’utilité publique. Celle-ci finance des projets scientifiques, artistiques et sociaux. En 2019, la fondation et Téthys annoncent ensemble un don de 100 millions d’euros pour la reconstruction de Notre-Dame de Paris.",
+          "source": "https://www.fondationbs.org/timeline"
+        },
+        {
+          "heading": "La transmission des responsabilités au conseil",
+          "body": "En 2025, Françoise Bettencourt Meyers quitte le conseil de L’Oréal après vingt-huit années de mandat. Au 31 décembre 2025, ses fils Jean-Victor et Nicolas Meyers ainsi que la société Téthys y siègent. Le rapport annuel attribue à cet ensemble familial 34,79 % du capital à cette date, sans assimiler cette participation à son patrimoine individuel.",
+          "source": "https://www.loreal-finance.com/en/annual-report-2025/governance/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1987",
+          "title": "Cofondation de la Fondation Bettencourt Schueller",
+          "source": "https://www.fondationbs.org/timeline",
+          "type": "philanthropy"
+        },
+        {
+          "date": "1997",
+          "title": "Entrée au conseil d’administration de L’Oréal",
+          "source": "https://www.loreal-finance.com/eng/2024-universal-registration-document/en/article/66/",
+          "type": "governance"
+        },
+        {
+          "date": "2012-01-31",
+          "title": "Prise de la présidence de la holding Téthys",
+          "source": "https://www.loreal-finance.com/eng/2024-universal-registration-document/en/article/66/",
+          "type": "governance"
+        },
+        {
+          "date": "2019",
+          "title": "Annonce du don conjoint pour Notre-Dame de Paris",
+          "source": "https://www.fondationbs.org/timeline",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2020",
+          "title": "Accession à la vice-présidence du conseil de L’Oréal",
+          "source": "https://www.loreal-finance.com/eng/2024-universal-registration-document/en/article/66/",
+          "type": "governance"
+        },
+        {
+          "date": "2025",
+          "title": "Fin du mandat au conseil de L’Oréal",
+          "source": "https://www.loreal-finance.com/en/annual-report-2025/governance/",
+          "type": "governance"
+        }
+      ]
     }
   }
 }
