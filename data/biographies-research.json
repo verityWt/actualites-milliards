@@ -1574,6 +1574,56 @@
           "type": "governance"
         }
       ]
+    },
+    "mukesh-ambani": {
+      "sections": [
+        {
+          "heading": "Formation et entrée dans le groupe familial",
+          "body": "Ingénieur chimiste formé à Mumbai, Mukesh Ambani poursuit des études de gestion à Stanford. Reliance distingue son entrée au conseil en 1977 de son arrivée dans les activités du groupe en 1981. Sa formation industrielle éclaire la nature des investissements qu'il dirige ensuite.",
+          "source": "https://www.ril.com/ar2015-16/bod.html"
+        },
+        {
+          "heading": "Du textile au raffinage de pétrole",
+          "body": "Ambani conduit l'expansion de Reliance vers les matières premières utilisées dans ses propres productions. Le groupe ajoute successivement la pétrochimie, le raffinage et l'extraction d'hydrocarbures. À Jamnagar, deux raffineries sont associées à des installations portuaires et énergétiques, permettant de réunir plusieurs opérations industrielles sur un même site.",
+          "source": "https://www.ril.com/about/chairman-managing-director"
+        },
+        {
+          "heading": "Distribution et télécommunications",
+          "body": "Le développement de Reliance Retail ajoute une activité tournée vers les consommateurs à un groupe historiquement industriel. En 2016, Ambani présente Jio aux actionnaires comme un réseau mobile conçu autour de la transmission de données. Le projet associe accès internet et services numériques, avec des offres destinées au marché indien.",
+          "source": "https://www.ril.com/about/chairman-managing-director"
+        },
+        {
+          "heading": "Reconnaissance professionnelle aux États-Unis",
+          "body": "Le 9 février 2016, The Economic Times rapporte son élection à la National Academy of Engineering américaine. Cette distinction récompense ses contributions à la direction industrielle dans le raffinage et la pétrochimie. Elle documente une reconnaissance professionnelle extérieure au groupe, sans constituer une mesure de sa fortune.",
+          "source": "https://economictimes.indiatimes.com/news/company/corporate-trends/mukesh-ambani-sam-pitroda-elected-to-nae-for-engineering-excellence/articleshow/50918592.cms"
+        }
+      ],
+      "events": [
+        {
+          "date": "1977",
+          "title": "Entrée au conseil de Reliance Industries",
+          "source": "https://www.ril.com/about/chairman-managing-director",
+          "type": "governance"
+        },
+        {
+          "date": "1981",
+          "title": "Arrivée dans les activités du groupe Reliance",
+          "source": "https://www.ril.com/ar2015-16/bod.html",
+          "type": "company"
+        },
+        {
+          "date": "2008-09",
+          "title": "Début de production de pétrole dans le bassin Krishna-Godavari",
+          "source": "https://www.ril.com/ar2015-16/bod.html",
+          "type": "company"
+        },
+        {
+          "date": "2016-02-09",
+          "title": "Annonce de son élection à la National Academy of Engineering",
+          "source": "https://economictimes.indiatimes.com/news/company/corporate-trends/mukesh-ambani-sam-pitroda-elected-to-nae-for-engineering-excellence/articleshow/50918592.cms",
+          "type": "company"
+        }
+      ]
     }
   }
 }
