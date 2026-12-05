@@ -962,6 +962,27 @@
   "carlos-slim-helu": [
     {
       "type": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Carlos_Slim_2014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlos_Slim_2014.jpg",
+      "original_source": "https://www.flickr.com/photos/itupictures/14198210214/",
+      "credit": "ITU / I. Wood",
+      "auteur": "ITU / I. Wood",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "legende": "Carlos Slim, remise du prix WTISD, 16 mai 2014. Recadrage réalisé par un contributeur Wikimedia Commons.",
+      "image_width": 986,
+      "image_height": 1306,
+      "dimensions_source": "Wikimedia Commons file description; not independently measured",
+      "identity_verified": true,
+      "identity_verification_method": "documentary_source_caption_only",
+      "source_verified": true,
+      "publication_autorisee": true,
+      "verification_date": "2026-12-05",
+      "technical_load_status": "not_tested",
+      "editorial_priority": 100
+    },
+    {
+      "type": "portrait",
       "src": "https://s1.staticld.com/2024/04/03/carlos-slim-helu-forbes.jpg",
       "credit": "Source : www.libertaddigital.com ; photographe non confirmé",
       "licence": "Non renseignée",
