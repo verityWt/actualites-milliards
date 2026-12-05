@@ -842,15 +842,16 @@
       "auteur": "Oracle PR / Hartmann Studios",
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-      "legende": "Larry Ellison — portrait d’archive, date de prise de vue non établie.",
+      "legende": "Larry Ellison, photographié le 22 septembre 2010 selon la publication originale d’Oracle PR.",
       "image_width": 2264,
       "image_height": 2376,
       "identity_verified": true,
       "identity_verification_method": "documentary_source_caption_only",
       "source_verified": true,
       "publication_autorisee": true,
-      "verification_date": "2026-12-03",
-      "editorial_priority": 100
+      "verification_date": "2026-12-05",
+      "editorial_priority": 100,
+      "original_source": "https://www.flickr.com/photos/oracle_images/5015810337"
     },
     {
       "type": "portrait",
