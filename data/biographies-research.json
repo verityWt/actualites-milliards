@@ -1760,6 +1760,62 @@
           "type": "company"
         }
       ]
+    },
+    "julia-koch": {
+      "sections": [
+        {
+          "heading": "Responsabilités dans les institutions",
+          "body": "Julia Koch siège au conseil de Koch Inc. et préside la fondation David H. Koch, selon cette dernière. Ces fonctions documentent son rôle institutionnel sans établir la répartition exacte du capital familial ni ses responsabilités opérationnelles dans le groupe industriel.",
+          "source": "https://www.davidkochfoundation.org/julia-koch"
+        },
+        {
+          "heading": "Du mécénat culturel à la gouvernance du Met",
+          "body": "Le Metropolitan Museum of Art retrace une relation commencée bien avant son entrée au conseil : Julia Koch obtient le statut de bienfaitrice en 1997, puis est élue administratrice le 10 janvier 2023. Elle a également exercé des responsabilités auprès de la School of American Ballet.",
+          "source": "https://www.metmuseum.org/de/press-releases/2023-trustee-announcement-2023-news"
+        },
+        {
+          "heading": "Financement de la recherche médicale",
+          "body": "La fondation familiale décrit plusieurs programmes soutenus par Julia Koch, notamment la recherche sur les maladies rénales à Columbia et les allergies alimentaires au Mount Sinai. Ces financements concernent des institutions de recherche et de soins distinctes du groupe industriel familial.",
+          "source": "https://www.jkff.org/julia-koch"
+        },
+        {
+          "heading": "Une fondation familiale et un projet hospitalier",
+          "body": "Créée en 2023, la Julia Koch Family Foundation annonce en février 2024 un don de 75 millions de dollars à NYU Langone pour un centre ambulatoire à West Palm Beach. Le communiqué du bénéficiaire prévoyait une ouverture en 2026 ; cette prévision ne constitue pas une confirmation de l'ouverture effective.",
+          "source": "https://nyulangone.org/news/julia-koch-family-foundation-gives-transformative-75-million-gift-new-state-art-nyu-langone-health-ambulatory-care-center-west-palm-beach"
+        }
+      ],
+      "events": [
+        {
+          "date": "1997",
+          "title": "Statut de bienfaitrice du Metropolitan Museum of Art",
+          "source": "https://www.metmuseum.org/de/press-releases/2023-trustee-announcement-2023-news",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2016",
+          "title": "Subvention pour une unité de recherche clinique à Stanford",
+          "source": "https://www.metmuseum.org/de/press-releases/2023-trustee-announcement-2023-news",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2023-01-10",
+          "title": "Élection au conseil du Metropolitan Museum of Art",
+          "source": "https://www.metmuseum.org/de/press-releases/2023-trustee-announcement-2023-news",
+          "type": "governance"
+        },
+        {
+          "date": "2023",
+          "title": "Création de la Julia Koch Family Foundation",
+          "source": "https://nyulangone.org/news/julia-koch-family-foundation-gives-transformative-75-million-gift-new-state-art-nyu-langone-health-ambulatory-care-center-west-palm-beach",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2024-02-21",
+          "title": "Annonce du don de 75 millions de dollars à NYU Langone",
+          "source": "https://nyulangone.org/news/julia-koch-family-foundation-gives-transformative-75-million-gift-new-state-art-nyu-langone-health-ambulatory-care-center-west-palm-beach",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
