@@ -1624,6 +1624,68 @@
           "type": "company"
         }
       ]
+    },
+    "giancarlo-devasini": {
+      "sections": [
+        {
+          "heading": "Du secteur médical au commerce informatique",
+          "body": "La biographie publiée par Bitfinex en 2018 situe l'obtention de son diplôme de médecine en 1990. Devasini change ensuite de secteur et crée Point-G en 1992 pour distribuer en Europe des composants informatiques importés d'Asie. Il fonde Solo en 1997, entreprise spécialisée notamment dans les mémoires électroniques.",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/"
+        },
+        {
+          "heading": "Entrée dans les activités de Bitfinex",
+          "body": "Selon le récit institutionnel de Bitfinex, Devasini rencontre Raphael Nicolle à la fin de 2012 et devient associé de la plateforme. Son activité porte notamment sur les relations bancaires et le recrutement. En mars 2018, la plateforme le présente comme son directeur financier.",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/"
+        },
+        {
+          "heading": "Responsabilités financières au sein de Tether",
+          "body": "Une déclaration réglementaire de janvier 2025 relative à Bitdeer identifie Devasini comme directeur financier et administrateur de sociétés du groupe Tether. Ce document décrit également des titres Bitdeer détenus indirectement par des entités du groupe. Ces participations déclarées ne constituent pas une estimation de son patrimoine personnel.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2025889/000110465925005344/tm253713d2_ex99a.htm"
+        },
+        {
+          "heading": "Transition vers la présidence du groupe",
+          "body": "Le 3 mars 2025, Reuters rapporte la nomination de Simon McWilliams à la direction financière de Tether et le passage de Devasini à la présidence du groupe. Cette réorganisation intervient alors que l'émetteur de stablecoins prépare un audit financier complet. L'annonce ne démontre pas que cet audit a été achevé.",
+          "source": "https://www.reuters.com/technology/tether-appoints-simon-mcwilliams-its-new-cfo-2025-03-03/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1992",
+          "title": "Création de Point-G dans la distribution informatique",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/",
+          "type": "company"
+        },
+        {
+          "date": "1997",
+          "title": "Fondation de la société Solo",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/",
+          "type": "company"
+        },
+        {
+          "date": "2012",
+          "title": "Rencontre avec Raphael Nicolle et rapprochement avec Bitfinex",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/",
+          "type": "company"
+        },
+        {
+          "date": "2018-03-12",
+          "title": "Publication du profil de directeur financier de Bitfinex",
+          "source": "https://blog.bitfinex.com/education/bitfinex-leadership-giancarlo-devasini/",
+          "type": "governance"
+        },
+        {
+          "date": "2025-01",
+          "title": "Responsabilités chez Tether documentées dans une déclaration réglementaire",
+          "source": "https://www.sec.gov/Archives/edgar/data/2025889/000110465925005344/tm253713d2_ex99a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2025-03-03",
+          "title": "Annonce du passage à la présidence de Tether",
+          "source": "https://www.reuters.com/technology/tether-appoints-simon-mcwilliams-its-new-cfo-2025-03-03/",
+          "type": "governance"
+        }
+      ]
     }
   }
 }
