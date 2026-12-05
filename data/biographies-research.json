@@ -1816,6 +1816,62 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "charles-koch": {
+      "sections": [
+        {
+          "heading": "Formation scientifique et entrée dans l’entreprise familiale",
+          "body": "Charles Koch obtient trois diplômes au Massachusetts Institute of Technology entre 1957 et 1959, en ingénierie générale, nucléaire et chimique. Cette formation précède son arrivée dans les activités industrielles de sa famille, dont il prendra ensuite la direction.",
+          "source": "https://www.kochinc.com/leadership/charles-koch"
+        },
+        {
+          "heading": "Du raffinage à la diversification industrielle",
+          "body": "Après avoir travaillé chez Arthur D. Little, il rejoint Koch Engineering en 1961 et accède à la présidence du groupe en 1967. L’historique déposé auprès de la SEC retrace notamment les acquisitions dans le raffinage en 1969 et 1981, puis dans le charbon en 1986. Ces opérations élargissent progressivement les activités du groupe.",
+          "source": "https://www.sec.gov/Archives/edgar/data/41077/000119312505225697/dex993.htm"
+        },
+        {
+          "heading": "Direction partagée et groupe non coté",
+          "body": "En 2023, Charles Koch devient codirecteur général. Le groupe, établi à Wichita, réunit désormais des entreprises dans des domaines aussi différents que le papier, les composants électroniques et les logiciels. Les revenus du groupe ne constituent pas une mesure de la fortune personnelle de son dirigeant.",
+          "source": "https://www.kochinc.com/leadership/charles-koch"
+        },
+        {
+          "heading": "Philanthropie et institutions de politique publique",
+          "body": "Charles Koch soutient des organisations qui défendent la liberté économique et individuelle, notamment le Mercatus Center et le Cato Institute. Ce dernier annonce le 6 mars 2025 qu’il lui attribue son prix Milton Friedman. Cette distinction émane d’une institution qu’il a contribué à soutenir et doit être comprise dans ce contexte.",
+          "source": "https://www.cato.org/visual-feature/charles-koch"
+        }
+      ],
+      "events": [
+        {
+          "date": "1957",
+          "title": "Diplôme en ingénierie générale au MIT",
+          "source": "https://www.kochinc.com/leadership/charles-koch",
+          "type": "company"
+        },
+        {
+          "date": "1961",
+          "title": "Entrée chez Koch Engineering",
+          "source": "https://www.sec.gov/Archives/edgar/data/41077/000119312505225697/dex993.htm",
+          "type": "company"
+        },
+        {
+          "date": "1967",
+          "title": "Accession à la présidence et à la direction générale",
+          "source": "https://www.sec.gov/Archives/edgar/data/41077/000119312505225697/dex993.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2023",
+          "title": "Passage à une direction générale partagée",
+          "source": "https://www.kochinc.com/leadership/charles-koch",
+          "type": "governance"
+        },
+        {
+          "date": "2025-03-06",
+          "title": "Annonce du prix Milton Friedman par le Cato Institute",
+          "source": "https://www.cato.org/visual-feature/charles-koch",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
