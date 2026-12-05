@@ -2052,6 +2052,86 @@
           "type": "investment"
         }
       ]
+    },
+    "dieter-schwarz": {
+      "sections": [
+        {
+          "heading": "Formation et succession dans le commerce familial",
+          "body": "Né à Heilbronn en 1939, Dieter Schwarz termine ses études secondaires en 1958 avant de suivre une formation commerciale dans l’entreprise familiale. Il obtient une procuration en 1962, puis devient associé personnellement responsable en 1963. Après la mort de son père en 1977, il assume seul la direction de l’entreprise.",
+          "source": "https://www.munzinger.de/register/portrait/biographien/wd/00/00000024237"
+        },
+        {
+          "heading": "Du commerce de gros au discount alimentaire",
+          "body": "L’histoire officielle de Lidl situe en 1973 l’ouverture des premiers magasins discount autour de Ludwigshafen. Schwarz transforme ainsi une activité de distribution de gros en réseau de vente au détail. Cette évolution s’appuie sur une entreprise familiale dont les origines remontent aux années 1930.",
+          "source": "https://karriere.lidl/wir-sind-lidl/unsere-geschichte"
+        },
+        {
+          "heading": "Expansion internationale et retrait de la direction",
+          "body": "Lidl ouvre ses premiers magasins français en 1989, puis entre sur le marché américain en 2017. Ces dates décrivent le développement de l’enseigne et ne permettent pas d’attribuer chaque décision opérationnelle à son fondateur. Le réseau atteint 10 000 magasins européens en 2015 selon l’entreprise.",
+          "source": "https://karriere.lidl/wir-sind-lidl/unsere-geschichte"
+        },
+        {
+          "heading": "Financement de l’enseignement et de la recherche",
+          "body": "La fondation Dieter Schwarz, créée le 18 novembre 1999, commence par financer des chaires universitaires. Elle soutient ensuite le campus de Heilbronn, dont la première tranche ouvre en septembre 2011. En mars 2025, elle annonce un accord avec la société Max Planck pour installer deux départements de recherche médicale à Heilbronn.",
+          "source": "https://www.dieter-schwarz-stiftung.de/stiftung/chronik.html"
+        }
+      ],
+      "events": [
+        {
+          "date": "1963",
+          "title": "Devient associé personnellement responsable de Lidl & Schwarz",
+          "source": "https://www.munzinger.de/register/portrait/biographien/wd/00/00000024237",
+          "type": "governance"
+        },
+        {
+          "date": "1973",
+          "title": "Ouverture des premiers magasins discount Lidl",
+          "source": "https://karriere.lidl/wir-sind-lidl/unsere-geschichte",
+          "type": "company"
+        },
+        {
+          "date": "1977",
+          "title": "Prend seul la direction de l’entreprise familiale",
+          "source": "https://www.munzinger.de/register/portrait/biographien/wd/00/00000024237",
+          "type": "governance"
+        },
+        {
+          "date": "1989",
+          "title": "Premières implantations de Lidl en France",
+          "source": "https://karriere.lidl/wir-sind-lidl/unsere-geschichte",
+          "type": "company"
+        },
+        {
+          "date": "1999-11-18",
+          "title": "Création de la fondation Dieter Schwarz",
+          "source": "https://www.dieter-schwarz-stiftung.de/stiftung/chronik.html",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2004",
+          "title": "Retrait de la direction opérationnelle",
+          "source": "https://www.munzinger.de/register/portrait/biographien/wd/00/00000024237",
+          "type": "governance"
+        },
+        {
+          "date": "2011-09-30",
+          "title": "Ouverture de la première tranche du campus de Heilbronn",
+          "source": "https://www.dieter-schwarz-stiftung.de/stiftung/chronik.html",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2017",
+          "title": "Ouverture des premiers magasins Lidl aux États-Unis",
+          "source": "https://karriere.lidl/wir-sind-lidl/unsere-geschichte",
+          "type": "company"
+        },
+        {
+          "date": "2025-03-13",
+          "title": "Accord de financement avec la société Max Planck",
+          "source": "https://www.dieter-schwarz-stiftung.de/stiftung/chronik.html",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
