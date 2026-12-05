@@ -1686,6 +1686,80 @@
           "type": "governance"
         }
       ]
+    },
+    "thomas-peterffy": {
+      "sections": [
+        {
+          "heading": "De la programmation aux marchés financiers",
+          "body": "Arrivé aux États-Unis en 1965 depuis la Hongrie, Thomas Peterffy travaille dans l'informatique avant de rejoindre les marchés financiers. En 1977, il acquiert un siège à l'American Stock Exchange et négocie des options sur actions pour son propre compte. Forbes décrit en 2018 le recours à des calculs préparés en dehors des séances pour établir ses prix.",
+          "source": "https://www.forbes.com/sites/maxjedeurpalmgren/2018/05/07/the-father-of-digital-trading-jumps-into-the-ranks-of-the-top-20-richest-americans/"
+        },
+        {
+          "heading": "Informatisation de la tenue de marché",
+          "body": "Le Museum of American Finance retrace le passage des modèles de valorisation à l'automatisation des transactions. En 1982, Peterffy exploite un système automatisé pour les options ; en 1983, ses collaborateurs disposent de terminaux portables. En 1986, son dispositif couvre également les actions et les contrats à terme.",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy"
+        },
+        {
+          "heading": "Création du courtier Interactive Brokers",
+          "body": "La création d'Interactive Brokers en 1993 étend les activités de Peterffy au courtage électronique. L'entreprise s'appuie sur les systèmes informatiques développés pour la tenue de marché afin de connecter ses services aux places boursières électroniques. Forbes rapporte une introduction en Bourse en 2007 et la cession d'une partie des activités de tenue de marché en septembre 2017.",
+          "source": "https://www.forbes.com/sites/maxjedeurpalmgren/2018/05/07/the-father-of-digital-trading-jumps-into-the-ranks-of-the-top-20-richest-americans/"
+        },
+        {
+          "heading": "Transmission de la direction opérationnelle",
+          "body": "Le document de gouvernance déposé en 2026 auprès de la SEC précise que Peterffy préside le conseil depuis novembre 2006. Il transmet la direction générale à Milan Galik en septembre 2019. À la date du document, le fondateur conserve des responsabilités relatives à la stratégie et à la gestion des risques, distinctes de la direction générale.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm"
+        }
+      ],
+      "events": [
+        {
+          "date": "1965",
+          "title": "Émigration de Hongrie vers les États-Unis",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy",
+          "type": "company"
+        },
+        {
+          "date": "1977",
+          "title": "Acquisition d'un siège à l'American Stock Exchange",
+          "source": "https://www.forbes.com/sites/maxjedeurpalmgren/2018/05/07/the-father-of-digital-trading-jumps-into-the-ranks-of-the-top-20-richest-americans/",
+          "type": "company"
+        },
+        {
+          "date": "1982",
+          "title": "Exploitation d'un système automatisé pour les options",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy",
+          "type": "company"
+        },
+        {
+          "date": "1983",
+          "title": "Développement de terminaux portables pour les traders",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy",
+          "type": "company"
+        },
+        {
+          "date": "1993",
+          "title": "Création du courtier électronique Interactive Brokers",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy",
+          "type": "company"
+        },
+        {
+          "date": "2007",
+          "title": "Introduction en Bourse d'Interactive Brokers",
+          "source": "https://www.forbes.com/sites/maxjedeurpalmgren/2018/05/07/the-father-of-digital-trading-jumps-into-the-ranks-of-the-top-20-richest-americans/",
+          "type": "transaction"
+        },
+        {
+          "date": "2019-09",
+          "title": "Transmission de la direction générale à Milan Galik",
+          "source": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2022",
+          "title": "Prix de carrière du Museum of American Finance",
+          "source": "https://www.moaf.org/about/people/thomas-peterffy",
+          "type": "company"
+        }
+      ]
     }
   }
 }
