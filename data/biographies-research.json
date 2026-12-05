@@ -2132,6 +2132,68 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "german-larrea-mota-velasco": {
+      "sections": [
+        {
+          "heading": "Une carrière au sein de Grupo México",
+          "body": "Le document préparatoire à l’assemblée de Southern Copper de 2026 situe son entrée au conseil de Grupo México en 1981. Après avoir exercé la vice-présidence exécutive, Larrea prend la direction du groupe en 1994. Ces mandats documentent sa trajectoire professionnelle sans établir à eux seuls la valeur de son patrimoine.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm"
+        },
+        {
+          "heading": "La diversification vers le transport ferroviaire",
+          "body": "À partir de 1997, Larrea dirige également Grupo Ferroviario Mexicano, selon le dossier réglementaire de Southern Copper. Cette responsabilité dans le transport s’ajoute à celle exercée dans le groupe industriel et montre que son activité professionnelle couvre plusieurs secteurs.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm"
+        },
+        {
+          "heading": "La gouvernance de Southern Copper",
+          "body": "Larrea préside le conseil de Southern Copper depuis décembre 1999 selon le document publié en avril 2026. Son mandat de directeur général de cette société s’achève en octobre 2004. La distinction entre ces fonctions permet de retracer la répartition des responsabilités au sein du groupe minier.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm"
+        },
+        {
+          "heading": "Les concessions ferroviaires face à l’État mexicain",
+          "body": "En mai 2023, les autorités mexicaines déclarent d’utilité publique une partie du réseau exploité par Ferrosur. Reuters rapporte le 31 mai un accord avec Grupo México portant sur une prolongation de concessions plutôt que sur un versement en espèces, d’après des sources proches des discussions. Ce reportage décrit une négociation concernant le groupe et non une transaction personnelle de Larrea.",
+          "source": "https://expansion.mx/empresas/2023/05/31/gobierno-mexicano-acuerdo-grupo-mexico-tramo-via-ferrosur"
+        }
+      ],
+      "events": [
+        {
+          "date": "1981",
+          "title": "Entrée au conseil de Grupo México",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "1994",
+          "title": "Prise de direction de Grupo México",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "1997",
+          "title": "Prise de direction de Grupo Ferroviario Mexicano",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "1999-12",
+          "title": "Début de la présidence de Southern Copper",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2004-10",
+          "title": "Fin du mandat de directeur général de Southern Copper",
+          "source": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+          "type": "governance"
+        },
+        {
+          "date": "2023-05-31",
+          "title": "Reuters rapporte un accord sur les concessions ferroviaires",
+          "source": "https://expansion.mx/empresas/2023/05/31/gobierno-mexicano-acuerdo-grupo-mexico-tramo-via-ferrosur",
+          "type": "regulation"
+        }
+      ]
     }
   }
 }
