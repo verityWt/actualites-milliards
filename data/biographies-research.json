@@ -1872,6 +1872,62 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "zhang-yiming": {
+      "sections": [
+        {
+          "heading": "Des premiers projets informatiques à ByteDance",
+          "body": "Avant de créer ByteDance, Zhang Yiming exerce des fonctions techniques dans deux plateformes numériques, travaille chez Microsoft et lance un moteur de recherche spécialisé dans le logement. Ces activités précèdent la création de son groupe avec Liang Rubo en mars 2012 à Pékin.",
+          "source": "https://www.bytedance.com/about"
+        },
+        {
+          "heading": "Diversification des services numériques",
+          "body": "Le groupe développe des services de diffusion de contenus et de collaboration professionnelle, dont Toutiao, Douyin, TikTok et Lark. Cette diversification permet de distinguer le périmètre de ByteDance de celui de sa seule application internationale de vidéos courtes.",
+          "source": "https://www.bytedance.com/about"
+        },
+        {
+          "heading": "Réorganisation et contraintes réglementaires",
+          "body": "Reuters rapporte en mai 2021 que ByteDance avait réorganisé la direction de ses activités chinoises en 2020. La même dépêche décrit les difficultés du projet de cession des activités américaines de TikTok à la suite des contestations judiciaires. Ces informations décrivent la situation de 2021.",
+          "source": "https://www.euronews.com/2021/05/20/us-bytedance-ceo-exclusive"
+        },
+        {
+          "heading": "Transmission de la direction générale",
+          "body": "Le 20 mai 2021, Zhang annonce aux salariés son intention de transmettre la direction à Liang Rubo, avec une période de transition de six mois. ByteDance confirme que Liang dirige le groupe depuis la fin de 2021 et présente les responsabilités ultérieures de Zhang comme centrées sur la stratégie de long terme.",
+          "source": "https://www.euronews.com/2021/05/20/us-bytedance-ceo-exclusive"
+        }
+      ],
+      "events": [
+        {
+          "date": "2012-03",
+          "title": "Fondation de ByteDance avec Liang Rubo",
+          "source": "https://www.bytedance.com/about",
+          "type": "company"
+        },
+        {
+          "date": "2020",
+          "title": "Réorganisation de la direction des activités chinoises",
+          "source": "https://www.euronews.com/2021/05/20/us-bytedance-ceo-exclusive",
+          "type": "governance"
+        },
+        {
+          "date": "2021-04",
+          "title": "Suspension des préparatifs d’introduction en Bourse",
+          "source": "https://www.euronews.com/2021/05/20/us-bytedance-ceo-exclusive",
+          "type": "transaction"
+        },
+        {
+          "date": "2021-05-20",
+          "title": "Annonce de la transmission de la direction générale",
+          "source": "https://www.euronews.com/2021/05/20/us-bytedance-ceo-exclusive",
+          "type": "governance"
+        },
+        {
+          "date": "2021",
+          "title": "Liang Rubo prend la direction générale en fin d’année",
+          "source": "https://www.bytedance.com/about",
+          "type": "governance"
+        }
+      ]
     }
   }
 }
