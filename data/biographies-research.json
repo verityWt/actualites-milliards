@@ -1928,6 +1928,80 @@
           "type": "governance"
         }
       ]
+    },
+    "zhong-shanshan": {
+      "sections": [
+        {
+          "heading": "Les origines du groupe Yangshengtang",
+          "body": "En mars 1993, Zhong Shanshan crée Yangshengtang. Le rapport annuel 2022 de Nongfu Spring retrace ses responsabilités successives au sein de cette entreprise, avant la création en septembre 1996 de la société à l’origine de Nongfu Spring. Ces deux créations constituent des étapes distinctes de son parcours entrepreneurial.",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "heading": "De l’eau conditionnée aux autres boissons",
+          "body": "Le prospectus de 2020 situe le lancement de la première eau conditionnée de Nongfu Spring en 1997. La transformation juridique de juin 2001 accompagne une évolution de l’entreprise qui élargit ensuite son offre aux jus en 2003, aux boissons fonctionnelles en 2004 et au thé en 2011. Le groupe ne dépend donc plus d’une seule catégorie de produits.",
+          "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0825/2020082500025.pdf#page=60"
+        },
+        {
+          "heading": "Responsabilités industrielles et pharmaceutiques",
+          "body": "Le rapport annuel 2022 précise que Zhong devient président du conseil de Nongfu Spring en juin 2001 puis directeur général en mai 2005. Il documente également son mandat à la présidence de Beijing Wantai Biological Pharmaceutical Enterprise entre novembre 2001 et janvier 2021. Ces mandats concernent deux sociétés distinctes.",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "heading": "La cotation et la valorisation du patrimoine",
+          "body": "Le 8 septembre 2020, l’entrée en Bourse de Nongfu Spring à Hong Kong entraîne une réévaluation de la participation du fondateur, rapportée le jour même par The Guardian. La valeur de marché de titres détenus ne correspond pas à une somme disponible en espèces et varie avec les cours.",
+          "source": "https://www.theguardian.com/business/2020/sep/08/flotation-china-zhong-shanshan-nongfu-spring-shares-hong-kong"
+        }
+      ],
+      "events": [
+        {
+          "date": "1993-03",
+          "title": "Création de Yangshengtang",
+          "type": "company",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "date": "1996-09",
+          "title": "Création de la société à l’origine de Nongfu Spring",
+          "type": "company",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "date": "1997",
+          "title": "Lancement de la première eau conditionnée Nongfu Spring",
+          "type": "company",
+          "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0825/2020082500025.pdf#page=60"
+        },
+        {
+          "date": "2001-06",
+          "title": "Transformation juridique et nomination à la présidence du conseil",
+          "type": "governance",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "date": "2005-05",
+          "title": "Nomination à la direction générale de Nongfu Spring",
+          "type": "governance",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        },
+        {
+          "date": "2011",
+          "title": "Lancement de la gamme de thé Oriental Leaf",
+          "type": "company",
+          "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0825/2020082500025.pdf#page=60"
+        },
+        {
+          "date": "2020-09-08",
+          "title": "Première séance de cotation à Hong Kong",
+          "type": "transaction",
+          "source": "https://www.theguardian.com/business/2020/sep/08/flotation-china-zhong-shanshan-nongfu-spring-shares-hong-kong"
+        },
+        {
+          "date": "2021-01",
+          "title": "Fin du mandat de président de Beijing Wantai",
+          "type": "governance",
+          "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
+        }
+      ]
     }
   }
 }
