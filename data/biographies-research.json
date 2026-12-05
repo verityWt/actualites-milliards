@@ -2002,6 +2002,56 @@
           "source": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216415000.PDF#page=61"
         }
       ]
+    },
+    "jeff-yass": {
+      "sections": [
+        {
+          "heading": "Formation quantitative et gestion de portefeuille",
+          "body": "Jeff Yass a obtenu un diplôme universitaire en économie et mathématiques à Binghamton. Le Carnegie Council le présente comme associé fondateur et directeur de Susquehanna, chargé notamment des opérations et de la gestion du portefeuille de la société.",
+          "source": "https://www.carnegiecouncil.org/people/jeff-yass"
+        },
+        {
+          "heading": "Des options à la création de Susquehanna",
+          "body": "Au printemps 1981, Yass accède au marché de Philadelphie grâce au soutien financier d'un opérateur établi. En 1987, il fonde Susquehanna avec ses associés. Le groupe se développe à partir du négoce d'options et étend progressivement ses activités à d'autres marchés.",
+          "source": "https://www.inquirer.com/politics/election/jeff-yass-pennsylvania-billionaire-susquehanna-international-group-tiktok-investor-20240325.html"
+        },
+        {
+          "heading": "Investissements privés et valorisation patrimoniale",
+          "body": "En mars 2024, le Philadelphia Inquirer décrit Yass comme un investisseur précoce dans ByteDance, propriétaire de TikTok. Le journal relève des estimations patrimoniales divergentes de Forbes et Bloomberg, ce qui illustre les difficultés de valorisation des actifs non cotés.",
+          "source": "https://www.inquirer.com/politics/election/jeff-yass-pennsylvania-billionaire-susquehanna-international-group-tiktok-investor-20240325.html"
+        },
+        {
+          "heading": "Financement politique et initiatives éducatives",
+          "body": "Reuters rapporte le 21 mars 2024 que ses contributions aux causes républicaines dépassaient alors 46 millions de dollars pour le cycle électoral en cours. Ses initiatives éducatives concernent notamment la liberté de choix scolaire, une politique débattue aux États-Unis. Ce montant est un relevé intermédiaire et non un total définitif.",
+          "source": "https://www.reuters.com/world/us/republican-hedge-fund-owner-tiktok-investor-yass-emerges-top-donor-us-election-2024-03-21/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1981",
+          "title": "Début des opérations sur le marché des options de Philadelphie",
+          "source": "https://www.phillymag.com/2009/08/26/beating-the-odds/",
+          "type": "company"
+        },
+        {
+          "date": "1987",
+          "title": "Création de Susquehanna avec ses associés",
+          "source": "https://www.inquirer.com/politics/election/jeff-yass-pennsylvania-billionaire-susquehanna-international-group-tiktok-investor-20240325.html",
+          "type": "company"
+        },
+        {
+          "date": "2024-03-21",
+          "title": "Reuters publie un bilan intermédiaire des contributions électorales",
+          "source": "https://www.reuters.com/world/us/republican-hedge-fund-owner-tiktok-investor-yass-emerges-top-donor-us-election-2024-03-21/",
+          "type": "regulation"
+        },
+        {
+          "date": "2024-03-25",
+          "title": "Le Philadelphia Inquirer documente les divergences de valorisation patrimoniale",
+          "source": "https://www.inquirer.com/politics/election/jeff-yass-pennsylvania-billionaire-susquehanna-international-group-tiktok-investor-20240325.html",
+          "type": "investment"
+        }
+      ]
     }
   }
 }
