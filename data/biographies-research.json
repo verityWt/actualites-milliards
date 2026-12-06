@@ -2466,6 +2466,56 @@
           "type": "company"
         }
       ]
+    },
+    "iris-fontbona": {
+      "sections": [
+        {
+          "heading": "La succession du groupe Luksic",
+          "body": "Originaire d’Antofagasta, Iris Fontbona devient héritière du patrimoine constitué par Andrónico Luksic Abaroa à son décès en 2005. Selon El País, les responsabilités opérationnelles des entreprises sont alors réparties entre les fils de la famille. Les informations publiques sur ses propres fonctions restent limitées.",
+          "source": "https://english.elpais.com/international/2024-01-08/the-hermetic-life-of-iris-fontbona-the-richest-woman-in-latin-america.html?outputType=amp"
+        },
+        {
+          "heading": "Le contrôle du capital minier",
+          "body": "Le rapport annuel 2006 d’Antofagasta décrit une structure de détention indirecte : la fondation E. Abaroa contrôle 60,65 % des actions ordinaires via Metalinvest et Kupferberg. Ces participations concernent la structure familiale et ne constituent pas une mesure de la propriété individuelle de Fontbona.",
+          "source": "https://www.aminerals.cl/docs/default-source/archivo/reportes/annual-report-and-financial-statements-2006.pdf#page=64"
+        },
+        {
+          "heading": "La séparation entre actionnariat et direction",
+          "body": "En 2006, Jean-Paul Luksic préside Antofagasta. Le rapport distingue le conseil du groupe des organes de direction de ses divisions minières, ferroviaires et de distribution d’eau. Un accord conclu en 1998 encadre les opérations avec l’actionnaire majoritaire et prévoit leur approbation par les administrateurs indépendants.",
+          "source": "https://www.aminerals.cl/docs/default-source/archivo/reportes/annual-report-and-financial-statements-2006.pdf#page=64"
+        },
+        {
+          "heading": "Un patrimoine diversifié et difficile à isoler",
+          "body": "En janvier 2024, El País décrit les intérêts familiaux dans Antofagasta, Quiñenco et l’hôtellerie croate. Le journal rapporte une estimation Bloomberg de 28,8 milliards de dollars pour le patrimoine familial. Cette évaluation historique ne permet pas de déterminer les liquidités ou la fortune individuelle actuelle de Fontbona.",
+          "source": "https://english.elpais.com/international/2024-01-08/the-hermetic-life-of-iris-fontbona-the-richest-woman-in-latin-america.html?outputType=amp"
+        }
+      ],
+      "events": [
+        {
+          "date": "1998",
+          "title": "Accord encadrant les relations avec l’actionnaire majoritaire d’Antofagasta",
+          "source": "https://www.aminerals.cl/docs/default-source/archivo/reportes/annual-report-and-financial-statements-2006.pdf#page=64",
+          "type": "governance"
+        },
+        {
+          "date": "2005",
+          "title": "Succession patrimoniale après le décès d’Andrónico Luksic Abaroa",
+          "source": "https://english.elpais.com/international/2024-01-08/the-hermetic-life-of-iris-fontbona-the-richest-woman-in-latin-america.html?outputType=amp",
+          "type": "governance"
+        },
+        {
+          "date": "2006-06-15",
+          "title": "Réorganisation des participations familiales dans Antofagasta sans changement du contrôle global",
+          "source": "https://www.aminerals.cl/docs/default-source/archivo/reportes/annual-report-and-financial-statements-2006.pdf#page=64",
+          "type": "transaction"
+        },
+        {
+          "date": "2024-01-08",
+          "title": "Publication par El País d’une enquête sur le patrimoine familial",
+          "source": "https://english.elpais.com/international/2024-01-08/the-hermetic-life-of-iris-fontbona-the-richest-woman-in-latin-america.html?outputType=amp",
+          "type": "investment"
+        }
+      ]
     }
   }
 }
