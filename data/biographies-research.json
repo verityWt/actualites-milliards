@@ -2715,6 +2715,68 @@
           "type": "governance"
         }
       ]
+    },
+    "jacqueline-mars": {
+      "sections": [
+        {
+          "heading": "Une carrière dans le groupe familial",
+          "body": "Jacqueline Mars a exercé des responsabilités opérationnelles dans l’entreprise de confiserie fondée par son grand-père. Elle a notamment dirigé la division alimentaire et siégé au conseil. Ces fonctions documentent son parcours professionnel au sein du groupe familial.",
+          "source": "https://www.horsefarmsforever.com/individual-family-founders/jacqueline-mars/"
+        },
+        {
+          "heading": "Retrait de la direction opérationnelle",
+          "body": "La Fondation des Archives nationales américaines indique en 2012 que Jacqueline Mars avait pris sa retraite de Mars Incorporated en 2001 et conservait alors un mandat d’administratrice. Cette indication historique ne permet pas de déduire la composition actuelle du conseil.",
+          "source": "https://archivesfoundation.org/news/foundation-for-the-national-archives-presents-2012-heritage-award-to-philanthropist-jacqueline-badger-mars/"
+        },
+        {
+          "heading": "Engagement dans les institutions culturelles",
+          "body": "Entrée au conseil de l’Opéra national de Washington en 2003, elle en prend la présidence en 2011. Une résolution reproduite au registre du Sénat en mai 2017 rappelle son rôle pendant le rapprochement avec le Kennedy Center et lui attribue un titre honorifique.",
+          "source": "https://www.govinfo.gov/content/pkg/CREC-2017-05-25/pdf/CREC-2017-05-25.pdf#page=85"
+        },
+        {
+          "heading": "Agriculture et protection foncière",
+          "body": "Propriétaire d’une exploitation agricole en Virginie, Jacqueline Mars soutient les activités équestres et la conservation des terres. En septembre 2017, le Land Trust of Virginia annonce la protection de Meredyth Farm par des servitudes de conservation enregistrées en août.",
+          "source": "https://vaunitedlandtrusts.org/member-news/land-trust-of-virginia-protects-meredyth-farm-forever/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2001",
+          "title": "Retraite de Mars Incorporated",
+          "source": "https://archivesfoundation.org/news/foundation-for-the-national-archives-presents-2012-heritage-award-to-philanthropist-jacqueline-badger-mars/",
+          "type": "governance"
+        },
+        {
+          "date": "2003",
+          "title": "Entrée au conseil de l’Opéra national de Washington",
+          "source": "https://www.govinfo.gov/content/pkg/CREC-2017-05-25/pdf/CREC-2017-05-25.pdf#page=85",
+          "type": "governance"
+        },
+        {
+          "date": "2011",
+          "title": "Élection à la présidence du conseil de l’Opéra national de Washington",
+          "source": "https://www.govinfo.gov/content/pkg/CREC-2017-05-25/pdf/CREC-2017-05-25.pdf#page=85",
+          "type": "governance"
+        },
+        {
+          "date": "2012-11-13",
+          "title": "Remise du Heritage Award des Archives nationales",
+          "source": "https://archivesfoundation.org/news/foundation-for-the-national-archives-presents-2012-heritage-award-to-philanthropist-jacqueline-badger-mars/",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2017-05-15",
+          "title": "Prise d’effet du titre de présidente honoraire du conseil de l’Opéra",
+          "source": "https://www.govinfo.gov/content/pkg/CREC-2017-05-25/pdf/CREC-2017-05-25.pdf#page=85",
+          "type": "governance"
+        },
+        {
+          "date": "2017-08",
+          "title": "Enregistrement des servitudes de conservation de Meredyth Farm",
+          "source": "https://vaunitedlandtrusts.org/member-news/land-trust-of-virginia-protects-meredyth-farm-forever/",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
