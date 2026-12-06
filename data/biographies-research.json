@@ -2516,6 +2516,161 @@
           "type": "investment"
         }
       ]
+    },
+    "masayoshi-son": {
+      "sections": [
+        {
+          "heading": "Des études américaines à la distribution de logiciels",
+          "body": "Pendant ses études aux États-Unis, Masayoshi Son s’intéresse à l’essor des microprocesseurs. Il crée en 1981 Nihon SoftBank, une entreprise japonaise initialement consacrée à la distribution de logiciels pour ordinateurs personnels. Le groupe lance également une activité d’édition en 1982.",
+          "source": "https://group.softbank/en/philosophy/history"
+        },
+        {
+          "heading": "L’expansion dans Internet",
+          "body": "SoftBank investit dans Yahoo! en 1995. Le groupe se diversifie ensuite dans les télécommunications et le commerce électronique, notamment par son investissement dans Alibaba. Ces opérations transforment progressivement le distributeur de logiciels en un groupe de participations technologiques.",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are"
+        },
+        {
+          "heading": "Les semi-conducteurs et les fonds d’investissement",
+          "body": "L’acquisition d’Arm et le lancement du premier Vision Fund en 2017 marquent deux orientations distinctes : le contrôle d’une société de propriété intellectuelle pour les semi-conducteurs et l’investissement dans un portefeuille de sociétés technologiques. La biographie officielle de Son rattache ces choix à sa direction du groupe.",
+          "source": "https://group.softbank/en/about/officer/son"
+        },
+        {
+          "heading": "La gouvernance d’Arm et de SoftBank",
+          "body": "Arm présente Son comme président de son conseil et dirigeant de SoftBank Group. Les fonctions dans la société mère, l’opérateur japonais et le groupe de semi-conducteurs doivent être distinguées des participations personnelles de Son.",
+          "source": "https://www.arm.com/company/board"
+        },
+        {
+          "heading": "Le tournant de l’intelligence artificielle",
+          "body": "Le rapport annuel 2026 de SoftBank retrace les investissements dans OpenAI depuis 2024 et les nouveaux engagements annoncés en 2025 et 2026. Ces annonces portent sur les investissements du groupe et ne doivent pas être assimilées à la fortune personnelle de son fondateur.",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are"
+        }
+      ],
+      "events": [
+        {
+          "date": "1981",
+          "title": "Création de Nihon SoftBank",
+          "source": "https://group.softbank/en/about/officer/son",
+          "type": "company"
+        },
+        {
+          "date": "1982",
+          "title": "Lancement de l’activité d’édition",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are",
+          "type": "company"
+        },
+        {
+          "date": "1995",
+          "title": "Investissement dans Yahoo!",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are",
+          "type": "investment"
+        },
+        {
+          "date": "2017",
+          "title": "Lancement du premier SoftBank Vision Fund",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are",
+          "type": "investment"
+        },
+        {
+          "date": "2023",
+          "title": "Cotation d’Arm au Nasdaq",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are",
+          "type": "company"
+        },
+        {
+          "date": "2024",
+          "title": "Premier investissement dans OpenAI",
+          "source": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are",
+          "type": "investment"
+        }
+      ]
+    },
+    "ken-griffin": {
+      "sections": [
+        {
+          "heading": "Les débuts de la gestion financière à Harvard",
+          "body": "Kenneth Griffin commence à investir alors qu’il étudie à Harvard. Son parcours initial s’appuie notamment sur les obligations convertibles et l’accès à des informations de marché en temps réel. Il obtient son diplôme en 1989, comme le confirme l’université.",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+        },
+        {
+          "heading": "La création de Citadel",
+          "body": "Après ses premiers résultats, Griffin attire l’attention du gestionnaire Frank Meyer. En 1990, il crée Wellington Financial Group, à l’origine de Citadel, avec 4,6 millions de dollars de capital initial selon l’historique de l’entreprise.",
+          "source": "https://www.citadel.com/who-we-are/"
+        },
+        {
+          "heading": "L’organisation de la société de gestion",
+          "body": "Griffin reste à la tête de Citadel, société de gestion alternative. Lors d’un entretien publié par Stanford, il revient sur sa formation, ses débuts et les choix d’investissement qui ont accompagné la croissance de l’entreprise. Les actifs gérés ne constituent pas son patrimoine personnel.",
+          "source": "https://www.gsb.stanford.edu/insights/ken-griffin-investing-winning-why-hes-focused-future"
+        },
+        {
+          "heading": "Le soutien financier à l’enseignement supérieur",
+          "body": "Le 11 avril 2023, Harvard annonce un don de 300 millions de dollars à sa Faculty of Arts and Sciences. L’université décide de donner le nom de Griffin à sa Graduate School of Arts and Sciences en reconnaissance de ses contributions.",
+          "source": "https://news.harvard.edu/gazette/story/2023/04/kenneth-c-griffin-makes-gift-of-300-million-to-fas/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1989",
+          "title": "Diplôme de Harvard",
+          "source": "https://news.harvard.edu/gazette/story/2023/04/kenneth-c-griffin-makes-gift-of-300-million-to-fas/",
+          "type": "education"
+        },
+        {
+          "date": "1990",
+          "title": "Création de Citadel",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/",
+          "type": "company"
+        },
+        {
+          "date": "2023-04-11",
+          "title": "Annonce du don de 300 millions de dollars à Harvard",
+          "source": "https://news.harvard.edu/gazette/story/2023/04/kenneth-c-griffin-makes-gift-of-300-million-to-fas/",
+          "type": "philanthropy"
+        }
+      ]
+    },
+    "giovanni-ferrero": {
+      "sections": [
+        {
+          "heading": "L’héritage industriel familial",
+          "body": "L’entreprise Ferrero trouve ses origines dans une pâtisserie d’Alba, dans le Piémont, en 1946. Giovanni Ferrero appartient à la troisième génération de la famille propriétaire. La société demeure une entreprise familiale, distincte du patrimoine individuel de ses actionnaires.",
+          "source": "https://www.ferrero.com/uk/en/faqs"
+        },
+        {
+          "heading": "La réorganisation de 2017",
+          "body": "À compter du 1er septembre 2017, Giovanni Ferrero assume la présidence exécutive, tandis que Lapo Civiletti accède à la direction générale. Cette séparation formalise la distinction entre la direction à long terme du groupe et ses opérations quotidiennes.",
+          "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-set-up-to-strengthen-global-position"
+        },
+        {
+          "heading": "La diversification par acquisitions",
+          "body": "L’historique du groupe décrit une diversification au-delà de la confiserie. L’acquisition annoncée de Fresystem en 2023 étend notamment la présence de Ferrero dans la boulangerie sucrée surgelée. Il s’agit d’opérations industrielles du groupe, et non d’investissements personnels documentés de Giovanni Ferrero.",
+          "source": "https://www.ferrero.com/int/en/about-us/a-story-of-a-family"
+        },
+        {
+          "heading": "La nouvelle gouvernance annoncée pour septembre 2026",
+          "body": "Ferrero annonce une nouvelle organisation prenant effet le 1er septembre 2026 sous la présidence de Giovanni Ferrero à Ferrero International S.A. Alessandro Nervegna doit diriger Ferrero Core et Lapo Civiletti prendre la vice-présidence de la holding ainsi que la présidence des activités Ferrero Ice Cream et WK Kellogg Co. La source établit l’organisation annoncée, sans permettre de déduire la répartition des droits de propriété.",
+          "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-and-leadership-roles-reporting-into-president-giovanni-ferrero"
+        }
+      ],
+      "events": [
+        {
+          "date": "2017-09-01",
+          "title": "Prise de fonction annoncée comme président exécutif",
+          "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-set-up-to-strengthen-global-position",
+          "type": "governance"
+        },
+        {
+          "date": "2023",
+          "title": "Acquisition annoncée de Fresystem par Ferrero",
+          "source": "https://www.ferrero.com/int/en/about-us/a-story-of-a-family",
+          "type": "transaction"
+        },
+        {
+          "date": "2026-09-01",
+          "title": "Date d’effet annoncée de la nouvelle gouvernance",
+          "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-and-leadership-roles-reporting-into-president-giovanni-ferrero",
+          "type": "governance"
+        }
+      ]
     }
   }
 }
