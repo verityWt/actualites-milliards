@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -2192,6 +2192,62 @@
           "title": "Reuters rapporte un accord sur les concessions ferroviaires",
           "source": "https://expansion.mx/empresas/2023/05/31/gobierno-mexicano-acuerdo-grupo-mexico-tramo-via-ferrosur",
           "type": "regulation"
+        }
+      ]
+    },
+    "gautam-adani": {
+      "sections": [
+        {
+          "heading": "Du négoce à la cotation en Bourse",
+          "body": "Gautam Adani fonde Adani Exports à Ahmedabad en 1988, après avoir travaillé dans le commerce des diamants. La société entre en Bourse le 1er novembre 1994. Cette étape marque le passage d'une entreprise de négoce à une société faisant appel aux marchés financiers.",
+          "source": "https://www.adani.com/about-us/our-journey"
+        },
+        {
+          "heading": "Mundra et les infrastructures portuaires",
+          "body": "En 1994, le groupe obtient une autorisation pour aménager un quai à Mundra. Deux postes d'accostage entrent en service en 1998. Le développement du port permet au groupe de prendre en charge une partie des infrastructures nécessaires à ses activités commerciales.",
+          "source": "https://www.adani.com/about-us/our-journey"
+        },
+        {
+          "heading": "L'acquisition des cimenteries indiennes de Holcim",
+          "body": "Le 16 septembre 2022, Holcim annonce avoir achevé la cession de ses participations dans Ambuja Cements et ACC au groupe Adani. Le vendeur indique avoir encaissé 6,4 milliards de dollars. Ce montant correspond au produit de la cession pour Holcim, et non à une estimation du patrimoine personnel du fondateur.",
+          "source": "https://www.holcim.com/media/media-releases/india-divestment-closing"
+        },
+        {
+          "heading": "Le financement des acquisitions industrielles",
+          "body": "Le 21 septembre 2022, Reuters rapporte que des titres des deux cimentiers ont été donnés en garantie, pour une valeur alors estimée à 12,5 milliards de dollars. Cette information décrit une opération financière datée et ne permet pas de déduire le niveau actuel de dette du groupe ni celui de son fondateur.",
+          "source": "https://www.euronews.com/next/2022/09/21/adani-entr-stocks"
+        }
+      ],
+      "events": [
+        {
+          "date": "1988",
+          "title": "Fondation de la société Adani Exports",
+          "source": "https://www.adani.com/about-us/our-journey",
+          "type": "company"
+        },
+        {
+          "date": "1994-11-01",
+          "title": "Introduction en Bourse de la société",
+          "source": "https://www.adani.com/about-us/our-journey",
+          "type": "company"
+        },
+        {
+          "date": "1998",
+          "title": "Mise en service de deux postes à quai à Mundra",
+          "source": "https://www.adani.com/about-us/our-journey",
+          "type": "company"
+        },
+        {
+          "date": "2022-09-16",
+          "title": "Clôture de la cession des activités indiennes de Holcim",
+          "source": "https://www.holcim.com/media/media-releases/india-divestment-closing",
+          "type": "transaction"
+        },
+        {
+          "date": "2022-09-21",
+          "title": "Publication des informations sur les titres donnés en garantie",
+          "source": "https://www.euronews.com/next/2022/09/21/adani-entr-stocks",
+          "type": "transaction"
         }
       ]
     }
