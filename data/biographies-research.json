@@ -2324,6 +2324,74 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "ma-huateng": {
+      "sections": [
+        {
+          "heading": "Formation informatique et premiers emplois",
+          "body": "Diplômé en 1993 de l’université de Shenzhen, Ma Huateng travaille ensuite dans les télécommunications chez China Motion Telecom Development. Le rapport annuel 2022 de Tencent précise qu’il y dirigeait les recherches consacrées aux systèmes de radiomessagerie sur Internet.",
+          "source": "https://www.lobbyregister.bundestag.de/media/1b/a6/214920/Tencent-Annual-Report-2022.pdf#page=69"
+        },
+        {
+          "heading": "La création de Tencent et les débuts de QQ",
+          "body": "Ma Huateng participe à la création de Tencent en novembre 1998. La messagerie QQ, lancée peu après, constitue le premier produit autour duquel se développe l’entreprise. La notice de Business of Fashion retrace ce passage du développement logiciel à la création d’une société de services numériques.",
+          "source": "https://businessoffashion-businessoffashion-prod.web.arc-cdn.net/people/pony-ma/"
+        },
+        {
+          "heading": "De la cotation au développement des services mobiles",
+          "body": "Tencent entre en Bourse à Hong Kong en juin 2004. En janvier 2011, le groupe lance Weixin, également connu sous le nom de WeChat. Le paiement intégré apparaît en août 2013, puis les mini-programmes en janvier 2017, élargissant les usages au-delà des échanges de messages.",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        },
+        {
+          "heading": "Diversification et responsabilités de direction",
+          "body": "Business of Fashion recense des investissements de Tencent dans le commerce électronique, notamment Flipkart et Vipshop en 2017. Le rapport annuel 2022 identifie Ma comme président du conseil et directeur général. Les investissements de la société doivent être distingués du patrimoine personnel du fondateur.",
+          "source": "https://businessoffashion-businessoffashion-prod.web.arc-cdn.net/people/pony-ma/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1993",
+          "title": "Obtention du diplôme à l’université de Shenzhen",
+          "type": "company",
+          "source": "https://www.lobbyregister.bundestag.de/media/1b/a6/214920/Tencent-Annual-Report-2022.pdf#page=69"
+        },
+        {
+          "date": "1998-11",
+          "title": "Cofondation de Tencent à Shenzhen",
+          "type": "company",
+          "source": "https://businessoffashion-businessoffashion-prod.web.arc-cdn.net/people/pony-ma/"
+        },
+        {
+          "date": "1999-02",
+          "title": "Lancement de la messagerie instantanée QQ",
+          "type": "company",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        },
+        {
+          "date": "2004-06-16",
+          "title": "Introduction en Bourse de Tencent à Hong Kong",
+          "type": "transaction",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        },
+        {
+          "date": "2011-01",
+          "title": "Lancement de la messagerie mobile Weixin",
+          "type": "company",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        },
+        {
+          "date": "2013-08",
+          "title": "Lancement du service de paiement Weixin Pay",
+          "type": "company",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        },
+        {
+          "date": "2017-01",
+          "title": "Lancement des mini-programmes de Weixin",
+          "type": "company",
+          "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
+        }
+      ]
     }
   }
 }
