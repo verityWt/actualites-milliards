@@ -2392,6 +2392,80 @@
           "source": "https://static.www.tencent.com/uploads/2025/05/21/377e00a5b3baf24c4d67479a496fbf3b.pdf"
         }
       ]
+    },
+    "robin-zeng": {
+      "sections": [
+        {
+          "heading": "Formation scientifique et premières batteries",
+          "body": "Robin Zeng Yuqun a obtenu un doctorat en physique de la matière condensée à l’Académie chinoise des sciences. Le Forum économique mondial situe en 1999 sa participation à la création d’ATL, entreprise spécialisée dans les accumulateurs lithium-ion destinés aux appareils électroniques.",
+          "source": "https://www.weforum.org/people/robin-zeng"
+        },
+        {
+          "heading": "Création de CATL et débouchés automobiles",
+          "body": "En 2011, Zeng fonde CATL avec une équipe issue de cette première aventure industrielle. La chronologie du groupe indique qu’un partenariat avec BMW commence en 2012, puis que des batteries sont développées pour le constructeur d’autobus Yutong en 2013. Ces contrats illustrent le passage vers les applications de traction.",
+          "source": "https://www.catl.com/en/about/profile/"
+        },
+        {
+          "heading": "Responsabilités de direction",
+          "body": "Le prospectus publié en mai 2025 distingue les fonctions exercées par Zeng : administrateur de la création de CATL à mai 2013, président du conseil depuis juin 2017 et directeur général depuis août 2022. Ces indications décrivent les mandats déclarés à la date du document.",
+          "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=241"
+        },
+        {
+          "heading": "Financement et diversification industrielle",
+          "body": "CATL acquiert Brunp Recycling en 2015 pour développer ses activités de recyclage. Son introduction à Shenzhen intervient en 2018, suivie d’une cotation à Hong Kong en 2025. Ces étapes concernent le financement et les activités de la société ; elles ne constituent pas une mesure du patrimoine personnel de son fondateur.",
+          "source": "https://www.catl.com/en/about/profile/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1999",
+          "title": "Participation à la création d’ATL",
+          "source": "https://www.weforum.org/people/robin-zeng",
+          "type": "company"
+        },
+        {
+          "date": "2011",
+          "title": "Fondation de CATL",
+          "source": "https://www.weforum.org/people/robin-zeng",
+          "type": "company"
+        },
+        {
+          "date": "2012",
+          "title": "Début du partenariat industriel avec BMW",
+          "source": "https://www.catl.com/en/about/profile/",
+          "type": "company"
+        },
+        {
+          "date": "2015",
+          "title": "Acquisition de Brunp Recycling par CATL",
+          "source": "https://www.catl.com/en/about/profile/",
+          "type": "transaction"
+        },
+        {
+          "date": "2017-06",
+          "title": "Accession à la présidence du conseil de CATL",
+          "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=241",
+          "type": "governance"
+        },
+        {
+          "date": "2018",
+          "title": "Introduction en Bourse à Shenzhen",
+          "source": "https://www.catl.com/en/about/profile/",
+          "type": "company"
+        },
+        {
+          "date": "2022-08",
+          "title": "Prise de fonction comme directeur général",
+          "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=241",
+          "type": "governance"
+        },
+        {
+          "date": "2025",
+          "title": "Cotation de CATL à Hong Kong",
+          "source": "https://www.catl.com/en/about/profile/",
+          "type": "company"
+        }
+      ]
     }
   }
 }
