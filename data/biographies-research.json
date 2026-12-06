@@ -2777,6 +2777,67 @@
           "type": "philanthropy"
         }
       ]
+    },
+    "john-mars": {
+      "sections": [
+        {
+          "heading": "Direction du groupe familial",
+          "body": "John Mars accède en 1973 à la coprésidence de Mars avec son frère Forrest. Cette responsabilité partagée est attestée par la notice publiée en 2016 à la mort de ce dernier. Elle inscrit son parcours dans la succession industrielle de la famille.",
+          "source": "https://www.washingtonpost.com/business/forrest-e-mars-jr-enigmatic-steward-of-family-confectionery-dies-at-84/2016/07/27/0265c442-5400-11e6-b7de-dfe509430c39_story.html"
+        },
+        {
+          "heading": "Internationalisation et transmission de la direction",
+          "body": "Le groupe attribue à John, Forrest et Jacqueline Mars son expansion internationale et la formalisation de ses principes de gestion. Depuis 2001, selon son historique institutionnel, la direction opérationnelle est confiée à des responsables extérieurs à la famille. Cette distinction ne renseigne pas sur la répartition actuelle du capital.",
+          "source": "https://www.mars.com/en-se/about/history"
+        },
+        {
+          "heading": "Financement durable des institutions scientifiques",
+          "body": "Le 26 janvier 2015, le conseil du Smithsonian approuve la création de deux fonds de dotation financés par John et Adrienne Mars pour soutenir les postes de direction du musée national de l’air et de l’espace et de son institut de biologie de la conservation. Le financement vise la continuité institutionnelle de ces fonctions.",
+          "source": "https://www.si.edu/sites/default/files/unit/regents/2015_1_26_web.pdf#page=9"
+        },
+        {
+          "heading": "Soutien à la conservation et aux expositions",
+          "body": "Le rapport annuel 2019 du Smithsonian documente un don de cinq millions de dollars pour la direction de son institut zoologique et un autre d’un million pour une exposition anniversaire. Ces engagements sont attribués conjointement à John et Adrienne Mars, sans ventilation individuelle.",
+          "source": "https://www.si.edu/sites/default/files/oa/ar19_spreads_web.pdf#page=16"
+        },
+        {
+          "heading": "Recherche sur les espèces des grandes plaines",
+          "body": "Dans son rapport 2023, le Smithsonian décrit un financement de trois millions de dollars apporté par le couple pour étudier les milieux naturels des grandes plaines américaines. Les recherches doivent notamment contribuer à la conservation du renard véloce et à la coopération avec les acteurs locaux.",
+          "source": "https://www.si.edu/sites/default/files/oa/smithsonian-2023-web.pdf#page=22"
+        }
+      ],
+      "events": [
+        {
+          "date": "1973",
+          "title": "Accession à la coprésidence de Mars avec Forrest",
+          "type": "governance",
+          "source": "https://www.washingtonpost.com/business/forrest-e-mars-jr-enigmatic-steward-of-family-confectionery-dies-at-84/2016/07/27/0265c442-5400-11e6-b7de-dfe509430c39_story.html"
+        },
+        {
+          "date": "2001",
+          "title": "Passage du groupe à une direction non familiale",
+          "type": "governance",
+          "source": "https://www.mars.com/en-se/about/history"
+        },
+        {
+          "date": "2015-01-26",
+          "title": "Approbation de deux dotations de direction au Smithsonian",
+          "type": "philanthropy",
+          "source": "https://www.si.edu/sites/default/files/unit/regents/2015_1_26_web.pdf#page=9"
+        },
+        {
+          "date": "2019",
+          "title": "Dons documentés pour le Smithsonian et son exposition anniversaire",
+          "type": "philanthropy",
+          "source": "https://www.si.edu/sites/default/files/oa/ar19_spreads_web.pdf#page=16"
+        },
+        {
+          "date": "2023",
+          "title": "Financement documenté de recherches sur les grandes plaines",
+          "type": "philanthropy",
+          "source": "https://www.si.edu/sites/default/files/oa/smithsonian-2023-web.pdf#page=22"
+        }
+      ]
     }
   }
 }
