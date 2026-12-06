@@ -2605,6 +2605,26 @@
           "heading": "Le soutien financier à l’enseignement supérieur",
           "body": "Le 11 avril 2023, Harvard annonce un don de 300 millions de dollars à sa Faculty of Arts and Sciences. L’université décide de donner le nom de Griffin à sa Graduate School of Arts and Sciences en reconnaissance de ses contributions.",
           "source": "https://news.harvard.edu/gazette/story/2023/04/kenneth-c-griffin-makes-gift-of-300-million-to-fas/"
+        },
+        {
+          "heading": "Les premiers investissements à Harvard",
+          "body": "Étudiant en économie à Harvard, Griffin expérimente l’arbitrage sur obligations convertibles. Le département d’économie de l’université décrit l’installation d’une antenne permettant de recevoir les cotations dans sa résidence universitaire. Cette activité précède son diplôme obtenu en 1989.",
+          "source": "https://www.economics.harvard.edu/sites/g/files/omnuum5991/files/2024-12/littlett2018_spread_1.pdf#page=6"
+        },
+        {
+          "heading": "La création de Citadel",
+          "body": "En 1990, Griffin fonde Citadel, après avoir obtenu le soutien de Frank Meyer, cofondateur de Glenwood Partners. Le développement de la société repose sur la gestion alternative de capitaux confiés par des investisseurs. Le musée américain de la finance retrace cette transition entre les premières opérations universitaires et la création de l’entreprise.",
+          "source": "https://www.moaf.org/about/people/kenneth-griffin"
+        },
+        {
+          "heading": "Deux activités financières distinctes",
+          "body": "En 2002, Griffin et ses associés créent Citadel Securities, entreprise spécialisée dans la tenue de marché. Cette activité consiste à fournir de la liquidité aux marchés financiers et se distingue de la gestion de fonds exercée par Citadel. La biographie institutionnelle identifie Griffin comme fondateur des deux entreprises.",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+        },
+        {
+          "heading": "Le financement des études universitaires",
+          "body": "En 2014, Griffin annonce un don de 150 millions de dollars à Harvard destiné notamment à soutenir les aides financières attribuées selon les besoins des étudiants. Le Museum of American Finance présente cette contribution dans sa notice de 2018. Ce don historique ne constitue pas une estimation de son patrimoine actuel.",
+          "source": "https://www.moaf.org/about/people/kenneth-griffin"
         }
       ],
       "events": [
@@ -2618,6 +2638,36 @@
           "date": "2023-04-11",
           "title": "Annonce du don de 300 millions de dollars à Harvard",
           "source": "https://news.harvard.edu/gazette/story/2023/04/kenneth-c-griffin-makes-gift-of-300-million-to-fas/",
+          "type": "philanthropy"
+        },
+        {
+          "date": "1987",
+          "title": "Début des opérations financières depuis Harvard",
+          "source": "https://www.economics.harvard.edu/sites/g/files/omnuum5991/files/2024-12/littlett2018_spread_1.pdf#page=6",
+          "type": "investment"
+        },
+        {
+          "date": "1989",
+          "title": "Obtention du diplôme en économie à Harvard",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/",
+          "type": "company"
+        },
+        {
+          "date": "1990",
+          "title": "Fondation de la société de gestion Citadel",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/",
+          "type": "company"
+        },
+        {
+          "date": "2002",
+          "title": "Création de Citadel Securities avec ses associés",
+          "source": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/",
+          "type": "company"
+        },
+        {
+          "date": "2014",
+          "title": "Don de 150 millions de dollars à Harvard",
+          "source": "https://www.moaf.org/about/people/kenneth-griffin",
           "type": "philanthropy"
         }
       ]
