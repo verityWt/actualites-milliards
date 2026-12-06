@@ -2250,6 +2250,80 @@
           "type": "transaction"
         }
       ]
+    },
+    "tadashi-yanai": {
+      "sections": [
+        {
+          "heading": "Du commerce familial à Uniqlo",
+          "body": "Diplômé de Waseda, Tadashi Yanai rejoint Ogori Shoji en 1972. Il succède à son père en 1984, année où ouvre le premier Uniqlo à Hiroshima. Le format de magasin périphérique expérimenté en 1985 accompagne ensuite le développement de l’enseigne.",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28"
+        },
+        {
+          "heading": "La transformation du réseau commercial",
+          "body": "Le changement de dénomination en Fast Retailing intervient en 1991. L’entreprise accède au marché boursier de Hiroshima en 1994, puis à celui de Tokyo en 1997. Le succès commercial des vêtements polaires à la fin de la décennie accompagne son implantation dans le centre de Tokyo.",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28"
+        },
+        {
+          "heading": "Production internationale et nouveaux marchés",
+          "body": "L’ouverture d’un bureau à Shanghai en 1999 permet de suivre la fabrication en Chine. Le groupe étend ensuite son réseau commercial hors du Japon, avec Londres en 2001 puis Shanghai en 2002. Ces implantations distinguent les fonctions de production et de distribution internationale.",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28"
+        },
+        {
+          "heading": "Responsabilités au sein du groupe",
+          "body": "La notice institutionnelle actualisée le 27 novembre 2026 indique que Yanai préside et dirige Fast Retailing depuis septembre 2005. Elle recense également sa présidence de la fondation depuis novembre 2018 et ses fonctions de président et directeur général d’Uniqlo depuis septembre 2023. Ces mandats ne constituent pas une mesure de son patrimoine.",
+          "source": "https://www.fastretailing.com/eng/about/company/profile_yanai.html"
+        }
+      ],
+      "events": [
+        {
+          "date": "1972-08",
+          "title": "Entrée dans l’entreprise familiale",
+          "source": "https://www.fastretailing.com/eng/about/company/profile_yanai.html",
+          "type": "company"
+        },
+        {
+          "date": "1984-09",
+          "title": "Accession à la direction générale",
+          "source": "https://www.fastretailing.com/eng/about/company/profile_yanai.html",
+          "type": "governance"
+        },
+        {
+          "date": "1991",
+          "title": "Adoption du nom Fast Retailing",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28",
+          "type": "company"
+        },
+        {
+          "date": "1994",
+          "title": "Cotation à la Bourse de Hiroshima",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28",
+          "type": "company"
+        },
+        {
+          "date": "1999",
+          "title": "Ouverture du bureau de Shanghai",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28",
+          "type": "company"
+        },
+        {
+          "date": "2001",
+          "title": "Ouverture d’un magasin à Londres",
+          "source": "https://link.springer.com/chapter/10.1007/978-981-19-9454-8_28",
+          "type": "company"
+        },
+        {
+          "date": "2005-09",
+          "title": "Nomination à la présidence et direction générale du groupe",
+          "source": "https://www.fastretailing.com/eng/about/company/profile_yanai.html",
+          "type": "governance"
+        },
+        {
+          "date": "2018-11",
+          "title": "Prise de présidence de la fondation Fast Retailing",
+          "source": "https://www.fastretailing.com/eng/about/company/profile_yanai.html",
+          "type": "philanthropy"
+        }
+      ]
     }
   }
 }
