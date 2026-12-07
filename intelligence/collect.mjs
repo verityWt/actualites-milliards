@@ -1,5 +1,17 @@
-import {mkdir,writeFile,rename} from 'node:fs/promises';import {gdeltRows,secRows,leiRows} from './core.mjs';
-const tasks=[{id:'gdelt',url:'https://api.gdeltproject.org/api/v2/doc/doc?query=economy%20OR%20investment&mode=artlist&format=json&maxrecords=50&timespan=24h',parse:gdeltRows},{id:'gleif',url:'https://api.gleif.org/api/v1/lei-records?page%5Bsize%5D=10&filter%5Bentity.legalName%5D=Microsoft',parse:leiRows}];
-const ua=process.env.SEC_USER_AGENT;if(ua&&/^[^\r\n]{5,200}$/.test(ua)&&/[^\s@]+@[^\s@]+\.[^\s@]+/.test(ua))tasks.push({id:'sec',url:'https://data.sec.gov/submissions/CIK0000789019.json',parse:x=>secRows(x,'0000789019'),headers:{'User-Agent':ua}});
-async function read(task){const r=await fetch(task.url,{redirect:'error',signal:AbortSignal.timeout(20000),headers:{Accept:'application/json',...task.headers}});if(!r.ok)throw Error('HTTP '+r.status);if(!(r.headers.get('content-type')||'').includes('json'))throw Error('non-JSON response');const reader=r.body.getReader(),chunks=[];let size=0;try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>5000000)throw Error('response too large');chunks.push(Buffer.from(value))}}finally{await reader.cancel().catch(()=>{});reader.releaseLock()}return task.parse(JSON.parse(Buffer.concat(chunks).toString('utf8')))}
-const output={generatedAt:new Date().toISOString(),sources:{},records:[]};if(!tasks.some(t=>t.id==='sec'))output.sources.sec={status:'disabled_missing_identified_user_agent'};for(const t of tasks){try{const rows=await read(t);output.sources[t.id]={status:'ok',count:rows.length};output.records.push(...rows)}catch(e){output.sources[t.id]={status:'error',message:String(e.message).slice(0,150)}}}if(!Object.values(output.sources).some(s=>s.status==='ok')){console.error(JSON.stringify(output.sources));process.exitCode=1}else{const dir=new URL('./output/',import.meta.url);await mkdir(dir,{recursive:true});await writeFile(new URL('snapshot.tmp',dir),JSON.stringify(output,null,2));await rename(new URL('snapshot.tmp',dir),new URL('snapshot.json',dir));console.log(JSON.stringify(output.sources))}
+// Collecte Actualites.fr Intelligence.
+// Usage : node intelligence/collect.mjs [--state <dossier>]
+// Par défaut, l'état et les vues publiques sont écrits dans intelligence/output/ (ignoré par git).
+// SEC n'est interrogée que si SEC_USER_AGENT contient une identification avec contact réel.
+import path from 'node:path';
+import { INTEL_DIR, runCollection } from './lib/pipeline.mjs';
+
+const args = process.argv.slice(2);
+const stateIndex = args.indexOf('--state');
+const stateDir = path.resolve(stateIndex >= 0 && args[stateIndex + 1] ? args[stateIndex + 1] : path.join(INTEL_DIR, 'output'));
+
+const { summary, anyOk } = await runCollection({ stateDir, log: line => console.log(line) });
+console.log(JSON.stringify({ ok: summary.ok, durationMs: summary.durationMs, requests: summary.requests, sources: summary.sources, added: summary.added, issues: summary.issues }, null, 1));
+if (!anyOk) {
+  console.error('Aucune source n’a répondu : les vues publiques précédentes sont conservées, seul status.json signale l’échec.');
+  process.exitCode = 1;
+}
