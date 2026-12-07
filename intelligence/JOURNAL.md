@@ -29,11 +29,18 @@ Chaque cycle consigne l'état constaté, les décisions, les preuves et la prior
 - Tests hors ligne : 14 sur 14 réussis localement (`node --test intelligence/*.test.mjs`).
 - Build historique : succès ; mêmes anomalies SEO qu'avant (16 pages), page `/radar/` ajoutée sans anomalie.
 - Interface : contrôlée avec données synthétiques (bureau et mobile), aucune erreur console.
-- Collecte réelle : voir l'exécution GitHub Actions et `public/status.json` sur `intelligence-data` (résultats consignés au cycle suivant).
+- Commits poussés sur `intelligence-v1` : `336f9c8` (module) et `50ca3d5` (workflow et copie `/radar/`).
+- Collecte réelle : **non exécutée**. L'exécution GitHub Actions 47832809855 a échoué sans démarrer, annotation GitHub : « The job was not started because your account is locked due to a billing issue. » Les exécutions des workflows historiques du 25 novembre présentent le même échec sans étape. Aucune donnée réelle n'a donc été publiée ; la branche `intelligence-data` n'existe pas encore et la page Radar affiche honnêtement l'absence de données.
+- Prévisualisation Cloudflare Pages de `50ca3d5` : suite de vérification « Cloudflare Workers and Pages » restée en file d'attente plus de 45 minutes, sans exécution (les commits précédents étaient construits en 30 secondes). Cause non vérifiable sans accès au tableau de bord Pages (quota mensuel, déploiements suspendus ou incident).
+
+### Blocages
+
+1. Compte GitHub verrouillé pour un problème de facturation : à régler par le titulaire du compte (paramètres de facturation GitHub). Tant qu'il persiste, aucune collecte automatique ne peut tourner sur GitHub Actions, y compris pour un dépôt public.
+2. Construction Pages non démarrée pour `intelligence-v1` : vérifier l'onglet Déploiements du projet `actualites-milliardaires`.
 
 ### Priorités suivantes
 
-1. Lire le premier `status.json` réel ; corriger requêtes GDELT, raisons sociales GLEIF non résolues et éventuelles discordances SEC.
-2. Activer le déclencheur horaire (fichier de workflow sur la branche par défaut).
+1. Après déblocage de la facturation GitHub : relancer le workflow (une poussée sur `intelligence-v1` suffit), lire le premier `status.json` réel ; corriger requêtes GDELT, raisons sociales GLEIF non résolues et éventuelles discordances SEC.
+2. Activer le déclencheur horaire en ajoutant le seul fichier de workflow sur `main` (commit préfixé `[CF-Pages-Skip]`), pas avant le déblocage pour éviter un échec par heure.
 3. Sources officielles hors États-Unis (AMF/ESEF, registres nationaux) pour les sociétés non SEC.
 4. Bulletins par client (portefeuilles séparés) pour les pilotes ; puis synthèse IA strictement liée aux preuves.
