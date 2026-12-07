@@ -489,6 +489,12 @@ homeHtml=homeHtml.replace('>Observatoire</a>','>Observatoire</a><a href="'+link(
 fs.writeFileSync(path.join(OUT, 'index.html'), homeHtml);
 write('pendant-que-vous-lisez', page({from:'pendant-que-vous-lisez',title:'Actualites.fr — Recherche',desc:'Retrouvez les dossiers sur les grandes fortunes.',canonical:'pendant-que-vous-lisez/',noindex:true,body:`<div class="band"><div class="in"><h1>Cette rubrique a été retirée</h1><p>Retrouvez les dossiers et comparaisons économiques.</p><a class="btn" href="${home('pendant-que-vous-lisez','finder')}">Explorer les fortunes</a></div></div>`}));
 if (fs.existsSync('src/_headers') && !PREVIEW) fs.copyFileSync('src/_headers', path.join(OUT, '_headers'));
+// Actualites.fr Intelligence (chantier séparé) : copie statique du Radar, sans accès réseau au build.
+if (fs.existsSync('intelligence/site/index.html')) {
+  fs.cpSync('intelligence/site', path.join(OUT, 'radar'), { recursive: true });
+  fs.mkdirSync(path.join(OUT, 'radar/lib'), { recursive: true });
+  for (const f of ['render.mjs', 'signals.mjs']) fs.copyFileSync(path.join('intelligence/lib', f), path.join(OUT, 'radar/lib', f));
+}
 
 // Public, machine-readable documentary data (no private or inferred traits).
 fs.mkdirSync(path.join(OUT,'data'),{recursive:true});
