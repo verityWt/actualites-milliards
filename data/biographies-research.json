@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -2836,6 +2836,56 @@
           "title": "Financement documenté de recherches sur les grandes plaines",
           "type": "philanthropy",
           "source": "https://www.si.edu/sites/default/files/oa/smithsonian-2023-web.pdf#page=22"
+        }
+      ]
+    },
+    "lukas-walton": {
+      "sections": [
+        {
+          "heading": "Origines familiales et activité professionnelle",
+          "body": "Petit-fils de Sam Walton, fondateur de Walmart, Lukas Walton est le fils de John T. Walton et de Christy Walton. En octobre 2021, Fast Company présente ses activités d’investissement dans les entreprises alimentaires. Cette filiation ne permet pas de déduire le montant exact de ses participations personnelles.",
+          "source": "https://www.fastcompany.com/90685059/walmart-heir-lukas-walton-is-launching-a-platform-to-reshape-the-food-system"
+        },
+        {
+          "heading": "Création d’un fonds consacré à l’agriculture",
+          "body": "En 2014, Walton fonde S2G Ventures avec un fonds initial de 100 millions de dollars. Selon sa biographie institutionnelle, le mandat initial porte sur l’alimentation et l’agriculture durables. Le capital du fonds doit être distingué de la fortune personnelle de son fondateur.",
+          "source": "https://www.buildersvision.com/who-we-are/lukas-walton/"
+        },
+        {
+          "heading": "Organisation des investissements et de la philanthropie",
+          "body": "Builders Initiative est lancée en 2017. Le regroupement présenté publiquement en 2021 sous le nom Builders Vision associe plusieurs modes de financement, notamment les investissements directs et les subventions. L’étude de Loyola University Chicago décrit une organisation centrée sur l’énergie, les océans et les systèmes alimentaires.",
+          "source": "https://www.luc.edu/baumhartcenter/media/publications/innovatorreports/buildersvision/"
+        },
+        {
+          "heading": "Séparation de S2G et responsabilités institutionnelles",
+          "body": "En mai 2024, S2G devient une société distincte et un conseiller en investissement enregistré, selon l’étude de Loyola. La séparation permet d’accueillir des capitaux extérieurs. Builders Vision précise que S2G Investment Advisers est désormais une entité indépendante qui n’est pas sous son contrôle.",
+          "source": "https://www.luc.edu/baumhartcenter/media/publications/innovatorreports/buildersvision/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2014",
+          "title": "Fondation de S2G Ventures",
+          "source": "https://www.buildersvision.com/who-we-are/lukas-walton/",
+          "type": "company"
+        },
+        {
+          "date": "2017",
+          "title": "Lancement de Builders Initiative",
+          "source": "https://www.luc.edu/baumhartcenter/media/publications/innovatorreports/buildersvision/",
+          "type": "philanthropy"
+        },
+        {
+          "date": "2021-10-12",
+          "title": "Présentation publique de Builders Vision",
+          "source": "https://www.fastcompany.com/90685059/walmart-heir-lukas-walton-is-launching-a-platform-to-reshape-the-food-system",
+          "type": "company"
+        },
+        {
+          "date": "2024-05",
+          "title": "Séparation de S2G en société indépendante",
+          "source": "https://www.luc.edu/baumhartcenter/media/publications/innovatorreports/buildersvision/",
+          "type": "governance"
         }
       ]
     }
