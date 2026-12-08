@@ -2960,6 +2960,112 @@
           "source": "https://www.reuters.com/business/msc-transfers-ownership-children-founder-gianluigi-aponte-2026-04-13/"
         }
       ]
+    },
+    "li-ka-shing": {
+      "sections": [
+        {
+          "heading": "De la fabrication à l'entrepreneuriat",
+          "body": "Après son arrivée à Hong Kong pendant la guerre, Li Ka-shing travaille dans le secteur des plastiques. Il crée Cheung Kong Industries en 1950, une entreprise manufacturière qui précède ses investissements immobiliers.",
+          "source": "https://ckah.com/senior-advisor"
+        },
+        {
+          "heading": "L'entrée dans la promotion immobilière",
+          "body": "En 1960, Li se tourne vers la promotion immobilière. La cotation de Cheung Kong Holdings en 1972 marque une nouvelle étape dans le financement et le développement de ses activités.",
+          "source": "https://www.lksf.org/our-founder/"
+        },
+        {
+          "heading": "Diversification du groupe industriel",
+          "body": "À la fin des années 1970, Li prend le contrôle de Hutchison Whampoa. Cette acquisition élargit le périmètre de ses activités au-delà de l'entreprise immobilière initiale.",
+          "source": "https://www.lksf.org/our-founder/"
+        },
+        {
+          "heading": "Retrait de la présidence et philanthropie",
+          "body": "Le 10 mai 2018, Li devient conseiller principal de CK Asset et de CK Hutchison. Sa fondation concentre ses interventions sur l'éducation et la médecine. Ce changement de fonction ne permet pas de déduire la valeur de ses participations personnelles.",
+          "source": "https://ckah.com/senior-advisor"
+        }
+      ],
+      "events": [
+        {
+          "date": "1950",
+          "title": "Création de Cheung Kong Industries",
+          "type": "company",
+          "source": "https://ckah.com/senior-advisor"
+        },
+        {
+          "date": "1960",
+          "title": "Entrée dans la promotion immobilière",
+          "type": "investment",
+          "source": "https://www.lksf.org/our-founder/"
+        },
+        {
+          "date": "1972",
+          "title": "Introduction en Bourse de Cheung Kong Holdings",
+          "type": "company",
+          "source": "https://www.lksf.org/our-founder/"
+        },
+        {
+          "date": "2018-05-10",
+          "title": "Prise de fonction comme conseiller principal des deux groupes",
+          "type": "governance",
+          "source": "https://ckah.com/senior-advisor"
+        }
+      ]
+    },
+    "stephen-schwarzman": {
+      "sections": [
+        {
+          "heading": "Formation et débuts dans la finance",
+          "body": "Stephen Schwarzman obtient son diplôme de Yale en 1969 puis celui de Harvard Business School en 1972. Chez Lehman Brothers, il se spécialise dans les opérations de rapprochement et d'acquisition d'entreprises.",
+          "source": "https://oyc.yale.edu/economics/econ-252-08/lecture-20"
+        },
+        {
+          "heading": "Création d'un gestionnaire d'actifs",
+          "body": "En 1985, Schwarzman fonde Blackstone avec Peter Peterson. Lors de sa conférence à Yale en 2008, le professeur Robert Shiller présente la société comme un gestionnaire spécialisé dans les investissements alternatifs.",
+          "source": "https://oyc.yale.edu/economics/econ-252-08/lecture-20"
+        },
+        {
+          "heading": "Soutien aux institutions culturelles et universitaires",
+          "body": "Blackstone indique que son cofondateur a consacré 100 millions de dollars à la bibliothèque publique de New York en 2007, puis 150 millions à Yale en 2015 pour la création d'un centre universitaire.",
+          "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        },
+        {
+          "heading": "Un programme international de formation",
+          "body": "En 2013, Schwarzman crée un programme de bourses à l'université Tsinghua de Pékin. Il vise la formation de futurs responsables et la compréhension de la Chine. Les engagements philanthropiques doivent être distingués des actifs personnels du donateur.",
+          "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1969",
+          "title": "Obtention du diplôme de Yale",
+          "type": "company",
+          "source": "https://oyc.yale.edu/economics/econ-252-08/lecture-20"
+        },
+        {
+          "date": "1985",
+          "title": "Fondation de Blackstone avec Peter Peterson",
+          "type": "company",
+          "source": "https://oyc.yale.edu/economics/econ-252-08/lecture-20"
+        },
+        {
+          "date": "2007",
+          "title": "Don à la bibliothèque publique de New York",
+          "type": "philanthropy",
+          "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        },
+        {
+          "date": "2013",
+          "title": "Création du programme Schwarzman Scholars",
+          "type": "philanthropy",
+          "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        },
+        {
+          "date": "2015",
+          "title": "Don destiné au Schwarzman Center de Yale",
+          "type": "philanthropy",
+          "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        }
+      ]
     }
   }
 }
