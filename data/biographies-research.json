@@ -2910,6 +2910,56 @@
           "type": "governance"
         }
       ]
+    },
+    "gianluigi-aponte": {
+      "sections": [
+        {
+          "heading": "De la navigation à la création de MSC",
+          "body": "Originaire de Sorrente, Gianluigi Aponte commence sa carrière dans le transport maritime de passagers au sein de l'entreprise familiale. Après un passage dans la banque, il revient au secteur maritime en 1970 pour créer MSC, dont l'activité débute avec un seul navire.",
+          "source": "https://www.msc.com/en/about-us/management/captain-gianluigi-aponte"
+        },
+        {
+          "heading": "Diversification dans les croisières",
+          "body": "En 1988, le groupe entre dans le secteur des croisières. Cette activité de transport de voyageurs se développe parallèlement au fret maritime. En avril 2011, le Malta Independent recensait onze navires de croisière dans la flotte du groupe.",
+          "source": "https://www.independent.com.mt/articles/2011-04-07/business-news/MSC-Founder-receives-Seatrade-personality-of-the-year-award-290351"
+        },
+        {
+          "heading": "Transmission de la direction opérationnelle",
+          "body": "Le 2 octobre 2014, MSC annonce la nomination de Diego Aponte comme président et directeur général. Son père prend la présidence exécutive du groupe et conserve une fonction de supervision des activités. La succession à la direction intervient donc avant la transmission de la propriété.",
+          "source": "https://www.msc.com/it/newsroom/news/2014/october/diego-aponte-becomes-president--ceo-of-msc"
+        },
+        {
+          "heading": "Transmission du capital familial",
+          "body": "Selon Reuters, MSC annonce le 13 avril 2026 que Gianluigi Aponte a transféré la propriété du groupe à ses enfants Diego et Alexa au dernier trimestre de 2025. Il conserve la présidence exécutive. Cette évolution doit être distinguée des estimations de patrimoine personnel, que les informations financières publiques du groupe privé ne permettent pas de recalculer précisément.",
+          "source": "https://www.reuters.com/business/msc-transfers-ownership-children-founder-gianluigi-aponte-2026-04-13/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1970",
+          "title": "Création de Mediterranean Shipping Company",
+          "type": "company",
+          "source": "https://www.msc.com/en/about-us/management/captain-gianluigi-aponte"
+        },
+        {
+          "date": "1988",
+          "title": "Entrée du groupe dans les croisières",
+          "type": "company",
+          "source": "https://www.independent.com.mt/articles/2011-04-07/business-news/MSC-Founder-receives-Seatrade-personality-of-the-year-award-290351"
+        },
+        {
+          "date": "2014-10-02",
+          "title": "Nomination de Diego Aponte à la direction générale",
+          "type": "governance",
+          "source": "https://www.msc.com/it/newsroom/news/2014/october/diego-aponte-becomes-president--ceo-of-msc"
+        },
+        {
+          "date": "2026-04-13",
+          "title": "Annonce de la transmission de propriété réalisée fin 2025",
+          "type": "governance",
+          "source": "https://www.reuters.com/business/msc-transfers-ownership-children-founder-gianluigi-aponte-2026-04-13/"
+        }
+      ]
     }
   }
 }
