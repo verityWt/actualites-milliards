@@ -26,7 +26,8 @@ export function gdeltDate(value) {
   const m = /^(\d{4})(\d{2})(\d{2})T?(\d{2})(\d{2})(\d{2})Z?$/.exec(String(value || ''));
   if (!m) return null;
   const iso = `${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}Z`;
-  return Number.isNaN(Date.parse(iso)) ? null : iso;
+  const stamp = Date.parse(iso);
+  return Number.isFinite(stamp) && new Date(stamp).toISOString() === iso.replace('Z', '.000Z') ? iso : null;
 }
 
 export function gdeltArticles(body, { companyId = null, limit = 100 } = {}) {
@@ -67,7 +68,7 @@ export function gdeltVolume(body) {
   if (!Array.isArray(series.data)) throw new Error('GDELT timeline schema invalid');
   return series.data.flatMap(point => {
     const date = gdeltDate(point?.date);
-    const value = Number(point?.value);
+    const value = typeof point?.value === 'number' ? point.value : NaN;
     return date && Number.isFinite(value) && value >= 0 ? [{ date, value }] : [];
   });
 }
@@ -136,7 +137,7 @@ export function gleifCandidates(body) {
     const entity = record?.attributes?.entity;
     const name = text(entity?.legalName?.name);
     if (typeof lei !== 'string' || !/^[A-Z0-9]{20}$/.test(lei) || !name) return [];
-    const otherNames = [...(entity.otherNames || []), ...(entity.transliteratedOtherNames || [])]
+    const otherNames = [...(Array.isArray(entity.otherNames) ? entity.otherNames : []), ...(Array.isArray(entity.transliteratedOtherNames) ? entity.transliteratedOtherNames : [])]
       .map(other => text(other?.name)).filter(Boolean).slice(0, 10);
     return [{
       lei,
