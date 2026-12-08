@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -2693,6 +2693,16 @@
           "heading": "La nouvelle gouvernance annoncée pour septembre 2026",
           "body": "Ferrero annonce une nouvelle organisation prenant effet le 1er septembre 2026 sous la présidence de Giovanni Ferrero à Ferrero International S.A. Alessandro Nervegna doit diriger Ferrero Core et Lapo Civiletti prendre la vice-présidence de la holding ainsi que la présidence des activités Ferrero Ice Cream et WK Kellogg Co. La source établit l’organisation annoncée, sans permettre de déduire la répartition des droits de propriété.",
           "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-and-leadership-roles-reporting-into-president-giovanni-ferrero"
+        },
+        {
+          "heading": "La succession à la direction générale",
+          "body": "En 2011, Giovanni Ferrero devient seul directeur général après le décès de son frère. Selon Reuters, cette période marque aussi une évolution du modèle de croissance du groupe, historiquement fondé sur le développement interne.",
+          "source": "https://www.rte.ie/news/business/2017/0331/864131-nutella-maker-ferrero/"
+        },
+        {
+          "heading": "Expansion américaine par acquisition",
+          "body": "En janvier 2018, Reuters rapporte que Ferrero annonce le rachat des activités américaines de confiserie de Nestlé pour 2,8 milliards de dollars. Le montant concerne une transaction du groupe et non le patrimoine individuel de son président.",
+          "source": "https://uk.investing.com/news/stock-market-news/dealmaking-ferrero-tycoon-breaks-decades-of-family-tradition-981286"
         }
       ],
       "events": [
@@ -2713,6 +2723,18 @@
           "title": "Date d’effet annoncée de la nouvelle gouvernance",
           "source": "https://www.ferrero.com/int/en/news-stories/news/the-ferrero-group-announces-new-governance-and-leadership-roles-reporting-into-president-giovanni-ferrero",
           "type": "governance"
+        },
+        {
+          "date": "2011",
+          "title": "Giovanni Ferrero devient seul directeur général du groupe",
+          "source": "https://www.rte.ie/news/business/2017/0331/864131-nutella-maker-ferrero/",
+          "type": "governance"
+        },
+        {
+          "date": "2018-01-16",
+          "title": "Annonce du rachat des activités américaines de confiserie de Nestlé",
+          "source": "https://uk.investing.com/news/stock-market-news/dealmaking-ferrero-tycoon-breaks-decades-of-family-tradition-981286",
+          "type": "transaction"
         }
       ]
     },
