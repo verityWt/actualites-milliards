@@ -87,6 +87,22 @@ export function formCategory(form) {
   return 'autre';
 }
 
+export function validCalendarDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const stamp = Date.parse(value + 'T00:00:00Z');
+  return Number.isFinite(stamp) && new Date(stamp).toISOString().slice(0, 10) === value;
+}
+
+export function validLEI(value) {
+  if (typeof value !== 'string' || !/^[A-Z0-9]{18}[0-9]{2}$/.test(value)) return false;
+  let remainder = 0;
+  for (const char of value) {
+    const n = char.charCodeAt(0);
+    remainder = (remainder * (n >= 65 ? 100 : 10) + (n >= 65 ? n - 55 : n - 48)) % 97;
+  }
+  return remainder === 1;
+}
+
 export function secFilings(body, cik, { limit = 40 } = {}) {
   if (!/^\d{10}$/.test(cik) || String(body?.cik ?? '').padStart(10, '0') !== cik) {
     throw new Error('SEC identity mismatch');
@@ -102,7 +118,7 @@ export function secFilings(body, cik, { limit = 40 } = {}) {
     const form = recent.form[i];
     if (typeof accession !== 'string' || !/^\d{10}-\d{2}-\d{6}$/.test(accession)) continue;
     if (typeof document !== 'string' || !/^[a-zA-Z0-9._-]+$/.test(document) || document === '.' || document === '..') continue;
-    if (typeof filingDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(filingDate)) continue;
+    if (!validCalendarDate(filingDate)) continue;
     if (typeof form !== 'string' || !form) continue;
     const accepted = text(recent.acceptanceDateTime?.[i], 40);
     const items = text(recent.items?.[i], 120)
@@ -121,7 +137,7 @@ export function secFilings(body, cik, { limit = 40 } = {}) {
       items,
       description: text(recent.primaryDocDescription?.[i], 160),
       filingDate,
-      reportDate: /^\d{4}-\d{2}-\d{2}$/.test(recent.reportDate?.[i] || '') ? recent.reportDate[i] : null,
+      reportDate: validCalendarDate(recent.reportDate?.[i]) ? recent.reportDate[i] : null,
       acceptedAt: Number.isNaN(Date.parse(accepted)) ? null : new Date(accepted).toISOString(),
       accession,
       url: 'https://www.sec.gov/Archives/edgar/data/' + Number(cik) + '/' + accession.replaceAll('-', '') + '/' + document,
@@ -136,7 +152,7 @@ export function gleifCandidates(body) {
     const lei = record?.id;
     const entity = record?.attributes?.entity;
     const name = text(entity?.legalName?.name);
-    if (typeof lei !== 'string' || !/^[A-Z0-9]{20}$/.test(lei) || !name) return [];
+    if (!validLEI(lei) || !name) return [];
     const otherNames = [...(Array.isArray(entity.otherNames) ? entity.otherNames : []), ...(Array.isArray(entity.transliteratedOtherNames) ? entity.transliteratedOtherNames : [])]
       .map(other => text(other?.name)).filter(Boolean).slice(0, 10);
     return [{
