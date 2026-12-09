@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialStatus": "source_anchored_reviewable",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "profiles": {
     "larry-page": {
       "sections": [
@@ -3064,6 +3064,62 @@
           "title": "Don destiné au Schwarzman Center de Yale",
           "type": "philanthropy",
           "source": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+        }
+      ]
+    },
+    "thomas-frist-jr": {
+      "sections": [
+        {
+          "heading": "Formation médicale et service militaire",
+          "body": "Thomas Frist Jr obtient son diplôme de médecine à Washington University en 1965. Après son retour à Vanderbilt pour une formation chirurgicale, il exerce pendant deux ans comme médecin militaire dans une base aérienne de Géorgie.",
+          "source": "https://www.tnhealthcarehall.com/2021/06/17/thomas-f-frist-jr/"
+        },
+        {
+          "heading": "Création d'un groupe hospitalier",
+          "body": "En 1968, il fonde Hospital Corporation of America avec son père et Jack Massey. Le projet réunit des établissements hospitaliers au sein d'une même entreprise afin de mutualiser certaines ressources. Le groupe commence son activité à Nashville.",
+          "source": "https://magazine.hcahealthcare.com/communities/inspiring-greatness/"
+        },
+        {
+          "heading": "Expansion du réseau hospitalier",
+          "body": "Une décision de la Federal Trade Commission publiée en 1985 retrace la croissance initiale de HCA : le groupe possède déjà 51 hôpitaux en 1973. Ce chiffre historique décrit les actifs de la société, et non le patrimoine personnel de son cofondateur.",
+          "source": "https://www.ftc.gov/sites/default/files/documents/commission_decision_volumes/volume-106/ftc_volume_decision_106_july_-_december_1985pages_361-527.pdf#page=10"
+        },
+        {
+          "heading": "Une fondation ancrée à Nashville",
+          "body": "La fondation créée par HCA en 1982 devient juridiquement indépendante en 1985 et prend le nom de Frist Foundation en avril 1997. Thomas Frist Jr préside son conseil en 2001. Ses activités philanthropiques se concentrent sur la région métropolitaine de Nashville.",
+          "source": "https://tennesseeencyclopedia.net/entries/frist-foundation/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1968",
+          "title": "Création de Hospital Corporation of America",
+          "type": "company",
+          "source": "https://magazine.hcahealthcare.com/communities/inspiring-greatness/"
+        },
+        {
+          "date": "1973",
+          "title": "HCA possède déjà 51 établissements hospitaliers",
+          "type": "company",
+          "source": "https://www.ftc.gov/sites/default/files/documents/commission_decision_volumes/volume-106/ftc_volume_decision_106_july_-_december_1985pages_361-527.pdf#page=10"
+        },
+        {
+          "date": "1982",
+          "title": "Création de la fondation philanthropique HCA",
+          "type": "philanthropy",
+          "source": "https://tennesseeencyclopedia.net/entries/frist-foundation/"
+        },
+        {
+          "date": "1997-04",
+          "title": "La fondation adopte le nom Frist Foundation",
+          "type": "philanthropy",
+          "source": "https://tennesseeencyclopedia.net/entries/frist-foundation/"
+        },
+        {
+          "date": "2001",
+          "title": "Présidence du conseil de la Frist Foundation",
+          "type": "philanthropy",
+          "source": "https://tennesseeencyclopedia.net/entries/frist-foundation/"
         }
       ]
     }
